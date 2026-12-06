@@ -1,0 +1,22 @@
+{
+  "events": [
+    {
+      "time": "00:00:01 - 00:06:26",
+      "priority": "high",
+      "title": "Opening Phase & Defensive Play by Sri Lanka",
+      "description": "Sri Lanka begins with energetic gameplay marked by strong defense and aggressive raids. Key moments include robust defensive points, multiple cheers for raiders like Kumarjit, advanced tackles, multi-point raids, and super tackles. The crowd reaction is enthusiastic, highlighting dynamic rotations and escape maneuvers."
+    },
+    {
+      "time": "00:06:26 - 00:11:51",
+      "priority": "high",
+      "title": "Mid-game Intensity and Strategic Moves",
+      "description": "This interval features critical do-or-die points and remarkable plays such as super tackles, bonus points, and multi-point raids. The rivalry between Sri Lanka and Maharashtra intensifies with combination tackles and all outs. The crowd remains highly engaged with cheers and applause. References to both women and men competitions are made, alongside mentions of championship progress."
+    },
+    {
+      "time": "00:11:51 - end",
+      "priority": "medium",
+      "title": "Championship Awarding Ceremony",
+      "description": "The event culminates in awarding the gold medal and the Commonwealth Kapati Championship Trophy. Suji Singh and the Indian team are prominently recognized as champions of Season 8. The final moments are celebrated with music and enthusiastic cheers, marking the event’s conclusion."
+    }
+  ]
+}

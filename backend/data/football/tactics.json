@@ -1,0 +1,357 @@
+{
+  "match_id": "FOOT_001",
+  "tactics_timeline": [
+    {
+      "event_id": "EVT_001",
+      "timestamp": {
+        "start_seconds": 6,
+        "end_seconds": 61,
+        "display": "00:06 - 01:01"
+      },
+      "event_summary": "Short pass from Otamendi to Camavinga early in play.",
+      "attacking_analysis": {
+        "player": "Otamendi",
+        "movement": "Short lateral pass",
+        "attacking_pattern": "Possession-based build-up",
+        "space_created": "Minimal; focus on maintaining possession",
+        "decision_quality": "Conservative, prioritizing ball retention"
+      },
+      "player_analysis": {
+        "role": "Defender/Initiator of buildup",
+        "positioning": "Deep defensive area, initiating play",
+        "decision_making": "Safe pass to maintain possession",
+        "strength": "Composure on ball"
+      },
+      "match_context": {
+        "phase": "early match phase",
+        "pressure_level": "Low to medium",
+        "strategic_importance": "Build rhythm and possession dominance"
+      },
+      "tactical_insight": {
+        "what_happened": "Otamendi opted for a short pass to Camavinga to build from the back steadily.",
+        "why_it_matters": "This reflects a possession-oriented approach emphasizing control rather than riskier forward passes.",
+        "possible_reason": "To avoid early turnovers and set a controlled tempo.",
+        "alternative_strategy": "Could have attempted a longer or riskier pass to initiate quicker attacks but might have exposed defensive risks.",
+        "possible_consequence": "Maintaining possession likely helped setting up their defensive shape and gradual build-up."
+      },
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT_002",
+      "timestamp": {
+        "start_seconds": 6,
+        "end_seconds": 61,
+        "display": "00:06 - 01:01"
+      },
+      "event_summary": "Kingsley Coman suffers an injury after being caught above the knee.",
+      "attacking_analysis": {
+        "team": "France",
+        "player": "Kingsley Coman",
+        "movement": "Wide forward play hampered by injury",
+        "attacking_pattern": "Wing play affected",
+        "space_created": "Reduced due to player struggling"
+      },
+      "defensive_analysis": {
+        "team": "Argentina",
+        "defensive_action": "Effective physical challenge"
+      },
+      "player_analysis": {
+        "role": "Winger",
+        "positioning": "Near side wing",
+        "decision_making": "N/A due to injury impact",
+        "strength": "Speed and dribbling (implied)",
+        "weakness": "Temporarily compromised by injury"
+      },
+      "match_context": {
+        "phase": "early to mid match",
+        "pressure_level": "Moderate",
+        "strategic_importance": "Potential weakening of attacking width for France"
+      },
+      "tactical_insight": {
+        "what_happened": "Coman was caught by a physical foul impacting his effectiveness on the wing.",
+        "why_it_matters": "Injury to an important winger reduces France's capability to exploit wide areas.",
+        "possible_reason": "Argentina’s physical approach to stifle dangerous wide outlets.",
+        "alternative_strategy": "France could have rotated or substituted to maintain width and attacking threat.",
+        "possible_consequence": "Reduced offensive options from the flank might limit France’s attacking variety."
+      },
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT_003",
+      "timestamp": {
+        "start_seconds": 149,
+        "end_seconds": 197,
+        "display": "02:29 - 03:17"
+      },
+      "event_summary": "Penalty awarded to France for a foul by Otamendi on Kolo Muani in the box.",
+      "attacking_analysis": {
+        "team": "France",
+        "player": "Kolo Muani",
+        "movement": "Runs into box behind defense",
+        "attacking_pattern": "Counterattack/Through ball",
+        "space_created": "Exploited defensive gap behind Otamendi",
+        "decision_quality": "Good timing and positioning to force foul"
+      },
+      "defensive_analysis": {
+        "team": "Argentina",
+        "player": "Otamendi",
+        "defensive_action": "Attempted to stop attacker with a tug, resulting in foul",
+        "pressing_type": "Reactive / last-ditch challenge",
+        "defensive_line": "Broken defensive line due to pace of attacker",
+        "defensive_weakness": "Exposure to runs behind"
+      },
+      "player_analysis": {
+        "role": "Center-back (Otamendi)",
+        "positioning": "Deep defensive position, caught out by pace",
+        "decision_making": "Risky defensive challenge that led to penalty",
+        "strength": "Experience",
+        "weakness": "Susceptibility to fast attackers in one-on-one"
+      },
+      "match_context": {
+        "phase": "late second half or crucial phase",
+        "pressure_level": "High",
+        "strategic_importance": "Critical moment offering France a chance to reduce deficit"
+      },
+      "tactical_insight": {
+        "what_happened": "Otamendi fouled Kolo Muani in the box, conceding a penalty.",
+        "why_it_matters": "This set-piece event gave France a crucial chance to score and shift momentum.",
+        "possible_reason": "High defensive pressure and pace of attackers forced rushed defending.",
+        "alternative_strategy": "Better defensive positioning or earlier interception to prevent penetration.",
+        "possible_consequence": "Penalty awarded potentially changed the contest dynamics in France’s favor."
+      },
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT_004",
+      "timestamp": {
+        "start_seconds": 197,
+        "end_seconds": 265,
+        "display": "03:17 - 04:25"
+      },
+      "event_summary": "Kylian Mbappé takes and converts the penalty for France.",
+      "attacking_analysis": {
+        "team": "France",
+        "player": "Kylian Mbappé",
+        "movement": "Penalty kick aimed at top corner",
+        "attacking_pattern": "Set-piece scoring opportunity",
+        "decision_quality": "High confidence and technical execution"
+      },
+      "defensive_analysis": {
+        "team": "Argentina",
+        "player": "Emi Martínez",
+        "defensive_action": "Goalkeeper attempting save",
+        "defensive_weakness": "Unable to stop penalty shot"
+      },
+      "player_analysis": {
+        "role": "Forward/Primary striker",
+        "positioning": "Center spot for penalty",
+        "decision-making": "Composed and precise under pressure",
+        "strength": "Penalty taking, composure"
+      },
+      "match_context": {
+        "phase": "late match phase",
+        "score_difference": "Goal reduced deficit",
+        "pressure_level": "Very high",
+        "strategic_importance": "Reduced Argentina's lead and boosted France’s morale"
+      },
+      "tactical_insight": {
+        "what_happened": "Mbappé scored from the penalty spot, reigniting France’s hopes.",
+        "why_it_matters": "This goal shifted momentum and psychological balance towards France.",
+        "possible_reason": "Mbappé’s composure and technical skill under pressure enabled scoring.",
+        "possible_consequence": "Elevated France’s attacking intent and pressured Argentina defensively."
+      },
+      "confidence": "high"
+    },
+    {
+      "event_id": "EVT_005",
+      "timestamp": {
+        "start_seconds": 325,
+        "end_seconds": 387,
+        "display": "05:25 - 06:27"
+      },
+      "event_summary": "Mbappé scores a spectacular volley to equalize, marking a dramatic comeback.",
+      "attacking_analysis": {
+        "team": "France",
+        "player": "Kylian Mbappé",
+        "movement": "Dynamic run into box culminating in volley finish",
+        "attacking_pattern": "Quick transitional counterattack",
+        "space_created": "Exploited defensive disorganization of Argentina",
+        "decision_quality": "Excellent timing and technical execution"
+      },
+      "defensive_analysis": {
+        "team": "Argentina",
+        "defensive_action": "Failed to maintain defensive block and mark key attacker",
+        "pressing_type": "Likely defeated by fast transition",
+        "defensive_line": "Lapse or stretched in defensive phase",
+        "defensive_weakness": "Susceptible to quick counterattacks and late defensive recovery"
+      },
+      "player_analysis": {
+        "role": "Striker, Leading Goal Scorer",
+        "positioning": "Advanced attacking position, ready for quick execution",
+        "decision-making": "Confident and quick, choosing volley over touch",
+        "strength": "Finishing ability, athleticism"
+      },
+      "match_context": {
+        "phase": "final minutes of regular time",
+        "score_difference": "Equalizer",
+        "time_remaining": "Very limited",
+        "pressure_level": "Extremely high",
+        "strategic_importance": "Critical game-changing moment"
+      },
+      "tactical_insight": {
+        "what_happened": "Mbappé capitalized on a rapid counterattack with a powerful volley to equalize.",
+        "why_it_matters": "This goal dramatically altered the momentum, erasing Argentina's lead and boosting France.",
+        "possible_reason": "France’s aggressive pressing and quick breaks exploited Argentina’s stretched defense.",
+        "alternative_strategy": "Argentina could have reinforced defensive compactness in transition.",
+        "possible_consequence": "Tipped the psychological balance and opened the match toward extra time or further drama."
+      },
+      "confidence": "high"
+    }
+  ],
+  "team_tactical_analysis": [
+    {
+      "team": "Argentina",
+      "playing_style": "Possession-based with confident build-up",
+      "attacking_strategy": "Short passes, controlled midfield play, wing support",
+      "defensive_strategy": "Mid block, press in midfield, man-marking key attackers",
+      "pressing_strategy": "Moderate press focused on retaining shape",
+      "build_up_pattern": "From back with secure passing, involving key midfielders and Messi",
+      "transition_strategy": "Possibly slower transitions after gaining possession",
+      "key_strengths": [
+        "Ball retention and short passing",
+        "Ability to control tempo",
+        "Experienced players managing match control"
+      ],
+      "weaknesses": [
+        "Vulnerability to fast counterattacks",
+        "Susceptibility to high-pressure wide attacks when key wingers injured",
+        "Lapses in defensive compactness towards end"
+      ],
+      "evidence_event_ids": [
+        "EVT_001",
+        "EVT_002",
+        "EVT_003",
+        "EVT_005"
+      ],
+      "confidence": "medium",
+      "timestamp": {
+        "start_seconds": 6,
+        "end_seconds": 387,
+        "display": "00:06 - 06:27"
+      }
+    },
+    {
+      "team": "France",
+      "playing_style": "Direct attacking with pace on wings and quick counters",
+      "attacking_strategy": "Fast breaks exploiting wide areas, set-piece utilization, individual brilliance",
+      "defensive_strategy": "Occasional reactive pressing, last-ditch tackles",
+      "pressing_strategy": "High pressing with focus on quick ball recovery",
+      "build_up_pattern": "Faster transitions favoring quick forward passes and runs",
+      "transition_strategy": "Quick counterattack to catch opponents unbalanced",
+      "key_strengths": [
+        "Pace and power in attack",
+        "Individual quality of Mbappé",
+        "Resilience to come back from deficit"
+      ],
+      "weaknesses": [
+        "Injury to important winger affecting width",
+        "Potential dependency on key players for attacking moments"
+      ],
+      "evidence_event_ids": [
+        "EVT_002",
+        "EVT_003",
+        "EVT_004",
+        "EVT_005"
+      ],
+      "confidence": "medium",
+      "timestamp": {
+        "start_seconds": 6,
+        "end_seconds": 387,
+        "display": "00:06 - 06:27"
+      }
+    }
+  ],
+  "phase_analysis": [
+    {
+      "phase": "early match",
+      "tactical_pattern": "Steady build-up and possession dominance from Argentina",
+      "attacking_performance": "Controlled passing and territorial management",
+      "defensive_performance": "Disciplined, maintaining structure, no high-risk defending",
+      "important_changes": [
+        "Kingsley Coman’s injury reduced France’s wing threat"
+      ],
+      "evidence_event_ids": [
+        "EVT_001",
+        "EVT_002"
+      ],
+      "confidence": "medium",
+      "timestamp": {
+        "start_seconds": 6,
+        "end_seconds": 61,
+        "display": "00:06 - 01:01"
+      }
+    },
+    {
+      "phase": "late match and final minutes",
+      "tactical_pattern": "France shifts to quick counterattacks and high press, Argentina under pressure",
+      "attacking_performance": "France exploits defensive gaps leading to penalties and goals",
+      "defensive_performance": "Argentina’s defensive line stretched, reactive fouls conceded",
+      "important_changes": [
+        "Penalty awarded and scored by Mbappé",
+        "Equalizing volley showcasing quick transition and execution"
+      ],
+      "evidence_event_ids": [
+        "EVT_003",
+        "EVT_004",
+        "EVT_005"
+      ],
+      "confidence": "high",
+      "timestamp": {
+        "start_seconds": 149,
+        "end_seconds": 387,
+        "display": "02:29 - 06:27"
+      }
+    }
+  ],
+  "overall": {
+    "key_turning_points": [
+      {
+        "point": "Penalty awarded to France after Otamendi’s foul on Kolo Muani (EVT_003)",
+        "timestamp": {
+          "start_seconds": 149,
+          "end_seconds": 197,
+          "display": "02:29 - 03:17"
+        }
+      },
+      {
+        "point": "Mbappé converting the penalty to reduce deficit (EVT_004)",
+        "timestamp": {
+          "start_seconds": 197,
+          "end_seconds": 265,
+          "display": "03:17 - 04:25"
+        }
+      },
+      {
+        "point": "Mbappé’s equalizing volley following quick transition (EVT_005)",
+        "timestamp": {
+          "start_seconds": 325,
+          "end_seconds": 387,
+          "display": "05:25 - 06:27"
+        }
+      }
+    ],
+    "most_effective_attacking_strategy": "France’s fast counterattacks exploiting defensive lapses",
+    "most_effective_defensive_strategy": "Argentina’s structured possession-based build-up in early phases",
+    "main_reason_for_result": "France’s resilience and tactical shift to quick counterattacks enabled them to erase the deficit and level the match",
+    "evidence_event_ids": [
+      "EVT_003",
+      "EVT_004",
+      "EVT_005"
+    ],
+    "timestamp": {
+      "start_seconds": 149,
+      "end_seconds": 387,
+      "display": "02:29 - 06:27"
+    }
+  }
+}

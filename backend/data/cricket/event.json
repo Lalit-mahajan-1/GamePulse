@@ -1,0 +1,64 @@
+{
+  "events": [
+    {
+      "time_slot": "00:00:05 - 00:00:44",
+      "title": "Rohit Sharma's Strong Start",
+      "description": "Rohit Sharma hits the first boundary with intent down the ground. His aggressive play sends the ball into the crowd. Australia strikes back with a wicket as Shubman Gill is dismissed. The pitch shows good batting conditions.",
+      "priority": "high"
+    },
+    {
+      "time_slot": "00:00:44 - 00:01:30",
+      "title": "Boundary and Catch Sequence",
+      "description": "Rohit Sharma dispatches another boundary with precise timing. A short ball is nailed by a bowler. A spectacular catch by Travis Head puts pressure on the Indian batting. The scoreboard shows 80 for two, and Australia gains momentum.",
+      "priority": "high"
+    },
+    {
+      "time_slot": "00:01:30 - 00:02:13",
+      "title": "Australia Tightens with Wickets",
+      "description": "Australia continues their pressure and gets key wickets, unsettling Indian batsmen. Zampa executes a crucial bowling spell. Australian fielders show excellent outfield work. The match intensity builds as India struggles.",
+      "priority": "high"
+    },
+    {
+      "time_slot": "00:02:13 - 00:03:03",
+      "title": "Building Pressure on India",
+      "description": "India attempts to stabilize with singles and good timing. Both sides play cautiously, aware of game dynamics. Australia's strategy to restrict singles keeps the pressure on. The run rate stalls at three runs this over.",
+      "priority": "med"
+    },
+    {
+      "time_slot": "00:03:03 - 00:03:49",
+      "title": "Milestones and Setbacks",
+      "description": "Virat Kohli reaches his 50th run amid crowd cheers. Soon after, key wickets fall including Jadeja. Despite boundary efforts, India faces setbacks. The crowd witnesses intense moments and close calls with umpiring decisions.",
+      "priority": "high"
+    },
+    {
+      "time_slot": "00:03:49 - 00:04:30",
+      "title": "Run Out and Finish of Innings",
+      "description": "A dramatic run out at the non-striker's end. Indian innings concludes at 240 runs. Australia celebrates a strong bowling performance early on. The first 10 overs saw a good 80 runs but followed by an Indian struggle in the middle.",
+      "priority": "high"
+    },
+    {
+      "time_slot": "00:05:00 - 00:05:41",
+      "title": "Australia’s Power Play Begins",
+      "description": "David Warner starts with intent, hitting boundaries and powerful drives. Travis Head and other batsmen establish dominance. The stadium roars as wickets fall for India. Zampa picks a big wicket, escalating the tension.",
+      "priority": "high"
+    },
+    {
+      "time_slot": "00:05:41 - 00:06:32",
+      "title": "Momentum Shift to Australia",
+      "description": "Mitchell Marsh takes key wickets with effective bowling. Travis Head delivers a six and a polished innings. Australian players gain confidence showing aggressive batting skills. The crowd senses Australia's growing advantage.",
+      "priority": "high"
+    },
+    {
+      "time_slot": "00:06:32 - 00:07:18",
+      "title": "Travis Head's Century",
+      "description": "Travis Head reaches his 50 and then a century with remarkable timing. Shots over the leg side and solid placement bring four runs repeatedly. He joins legends with his World Cup final century. Australian dominance is evident.",
+      "priority": "high"
+    },
+    {
+      "time_slot": "00:07:18 - 00:08:59",
+      "title": "Australia Secures Victory",
+      "description": "Marnus Labuschagne supports the innings with key runs. Australia completes their chase and wins the World Cup for the sixth time. The crowd erupts as Australia celebrates a historic victory over the home team India.",
+      "priority": "high"
+    }
+  ]
+}

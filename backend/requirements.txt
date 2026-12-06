@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+psycopg[binary]>=3.2
+pgvector>=0.3
+sentence-transformers>=3.0
+python-dotenv>=1.0
+pydantic>=2.7
+groq>=0.11
+livekit
+livekit-api
+edge-tts
+miniaudio

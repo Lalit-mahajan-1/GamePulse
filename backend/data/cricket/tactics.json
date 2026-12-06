@@ -1,0 +1,324 @@
+{
+  "match_id": "MATCH_001",
+  "tactics_timeline": [
+    {
+      "event_id": "EVT_001",
+      "timestamp": {
+        "start_seconds": 5,
+        "end_seconds": 27,
+        "display": "00:05 - 00:27"
+      },
+      "innings": 1,
+      "over": 1,
+      "ball": 1,
+      "event_summary": "Rohit Sharma scored a boundary early in the innings with a front-foot drive down the ground, establishing positive intent.",
+      "phase": "powerplay",
+      "tactics": {
+        "batting_analysis": {
+          "player": "Rohit Sharma",
+          "technique": "front-foot drive",
+          "decision": "Taking an aggressive stroke early to set the tone",
+          "strength": "Ability to play attacking shots along the ground with timing",
+          "weakness": "Occasional uncharacteristic shots such as the slight hack mentioned"
+        },
+        "bowling_analysis": {
+          "effectiveness": "Bowler failed to maintain a tight line and length, allowing easy boundary"
+        },
+        "captaincy_analysis": {
+          "alternative_decision": "Stricter field placements and tighter bowling lines might have checked early runs"
+        },
+        "tactical_insight": {
+          "what_happened": "An intentional aggressive shot took advantage of loose bowling.",
+          "why_it_matters": "Helped the batting side gain early runs and momentum.",
+          "what_could_be_done_differently": "Bowler could have bowled a fuller, tighter length to restrict scoring.",
+          "possible_consequence": "Setback for bowling side allowing batting side to dictate pace."
+        }
+      },
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT_002",
+      "timestamp": {
+        "start_seconds": 5,
+        "end_seconds": 27,
+        "display": "00:05 - 00:27"
+      },
+      "innings": 1,
+      "over": 1,
+      "ball": 2,
+      "event_summary": "Shubman Gill was caught out by a catch to mid-on, marking the first wicket of the innings.",
+      "phase": "powerplay",
+      "tactics": {
+        "batting_analysis": {
+          "player": "Shubman Gill",
+          "technique": "Attempted front-foot aggressive stroke but misjudged elevation",
+          "decision": "Taking the risk to play an attacking shot early",
+          "strength": "Positive intent to score quickly",
+          "weakness": "Lack of control or timing led to a catchable ball"
+        },
+        "bowling_analysis": {
+          "delivery_strategy": "Short delivery floated in the slot",
+          "line_and_length": "Short but in a scoring zone creating a catching opportunity",
+          "variation": "Possibly intending to provoke mistimed hit",
+          "effectiveness": "Effective as resulted in a wicket"
+        },
+        "fielding_analysis": {
+          "field_placement": "Close catch at mid-on",
+          "fielding_strategy": "Aggressive close catching to capitalize on risky shots",
+          "execution": "Excellent catch under pressure by fielder"
+        },
+        "captaincy_analysis": {
+          "decision": "Bowling short delivery to tempt batsman",
+          "field_setting": "Mid-on catch programmed to take advantage of aerial shots"
+        },
+        "tactical_insight": {
+          "what_happened": "Bowler induced a risky shot and fielders executed to take a key wicket early.",
+          "why_it_matters": "Reduced batting side momentum and increased bowling side’s confidence.",
+          "what_could_be_done_differently": "Batsman might play more cautiously or choose safer shots early on.",
+          "possible_consequence": "Forced batting side to rebuild innings with fewer wickets in hand."
+        }
+      },
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT_004",
+      "timestamp": {
+        "start_seconds": 190,
+        "end_seconds": 205,
+        "display": "03:10 - 03:25"
+      },
+      "innings": 1,
+      "over": 5,
+      "ball": 2,
+      "event_summary": "Virat Kohli was dismissed bowled by an inside edge that deflected onto the stumps, delivering a significant wicket.",
+      "phase": "middle overs",
+      "tactics": {
+        "batting_analysis": {
+          "player": "Virat Kohli",
+          "technique": "Attempted a single with misjudged inside edge",
+          "decision": "Chose to dance down the wicket to score",
+          "strength": "Footwork was positive, indicating intent to score",
+          "weakness": "Edge indication suggests slight technical vulnerability"
+        },
+        "bowling_analysis": {
+          "delivery_strategy": "Maintained line and length targeting stumps",
+          "line_and_length": "Good length challenging the batter's defense",
+          "effectiveness": "Delivery successfully forced a dismissal"
+        },
+        "tactical_insight": {
+          "what_happened": "Bowling pressured the batter into a risky single leading to a bowled dismissal.",
+          "why_it_matters": "Disrupts batting team's momentum and wicket partnerships.",
+          "what_could_be_done_differently": "Batsman could have opted for conservative running or improved shot execution.",
+          "possible_consequence": "Increased burden on middle-order batters."
+        }
+      },
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT_007",
+      "timestamp": {
+        "start_seconds": 541,
+        "end_seconds": 563,
+        "display": "09:01 - 09:23"
+      },
+      "innings": 1,
+      "over": 9,
+      "ball": 5,
+      "event_summary": "David Warner was caught by Zampa, removing a dangerous batter and shifting momentum.",
+      "phase": "middle overs",
+      "tactics": {
+        "batting_analysis": {
+          "player": "David Warner",
+          "technique": "Attempted a shot that edged the ball",
+          "decision": "Aiming to capitalize on wide deliveries",
+          "strength": "Aggression and intent to score quickly",
+          "weakness": "Possibly impatience or misjudged range"
+        },
+        "bowling_analysis": {
+          "player": "Zampa",
+          "delivery_strategy": "Utilized an effective slower ball or spin variation",
+          "line_and_length": "Bowled in the slot to induce edge",
+          "variation": "Spin or flight to deceive batter",
+          "effectiveness": "Successful in securing key wicket"
+        },
+        "fielding_analysis": {
+          "field_placement": "Close catch by spinner",
+          "fielding_strategy": "Positioned to capitalize on edges",
+          "execution": "Excellent catch taking pressure off the bowler"
+        },
+        "captaincy_analysis": {
+          "decision": "Set attacking fields with close catchers around the bat",
+          "field_setting": "Spin close catching positions",
+          "alternative_decision": "Continue to attack key batters aggressively"
+        },
+        "tactical_insight": {
+          "what_happened": "Bowler lured batter into a false shot resulting in a catch.",
+          "why_it_matters": "Diminishes batting side's scoring potential and momentum.",
+          "what_could_be_done_differently": "Batter could play more cautiously or adjust to bowler’s variations.",
+          "possible_consequence": "Provides bowling side momentum boost and confidence."
+        }
+      },
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT_009",
+      "timestamp": {
+        "start_seconds": 641,
+        "end_seconds": 655,
+        "display": "10:41 - 10:55"
+      },
+      "innings": 1,
+      "over": 12,
+      "ball": 1,
+      "event_summary": "Travis Head scored a six, demonstrating aggressive power hitting in the later overs.",
+      "phase": "death overs",
+      "tactics": {
+        "batting_analysis": {
+          "player": "Travis Head",
+          "technique": "Back-foot lofted shot",
+          "decision": "Capitalized on a scoring opportunity with power hitting",
+          "strength": "Power and timing to clear boundary"
+        },
+        "bowling_analysis": {
+          "effectiveness": "Bowling was unable to contain batter’s aggression"
+        },
+        "captaincy_analysis": {
+          "decision": "Bowler to vary pace or adjust line",
+          "field_setting": "Possible deep field settings to contain sixes",
+          "alternative_decision": "Introduce yorkers or slower balls to limit boundaries"
+        },
+        "tactical_insight": {
+          "what_happened": "Batter took advantage of loose bowling to score maximum runs.",
+          "why_it_matters": "Increases the batting side’s total rapidly in crucial phase.",
+          "what_could_be_done_differently": "Bowling side could focus on tighter yorkers and variations.",
+          "possible_consequence": "Bowling team faces increased pressure to defend total."
+        }
+      },
+      "confidence": "medium"
+    },
+    {
+      "event_id": "EVT_014",
+      "timestamp": {
+        "start_seconds": 810,
+        "end_seconds": 840,
+        "display": "13:30 - 14:00"
+      },
+      "innings": 1,
+      "event_summary": "Australia win the World Cup in front of a large home crowd, culminating a strong team performance.",
+      "phase": "match conclusion",
+      "tactics": {
+        "tactical_insight": {
+          "what_happened": "Australia successfully chased or defended a target to win final.",
+          "why_it_matters": "Marks a historic achievement and impact on national morale.",
+          "possible_consequence": "Influences future strategies and player reputations."
+        }
+      },
+      "confidence": "high"
+    }
+  ],
+  "phase_tactics": [
+    {
+      "phase": "powerplay",
+      "overs": "1-6",
+      "batting_strategy": "Positive intent with aggressive front-foot strokes to exploit fielding restrictions.",
+      "bowling_strategy": "Use of short-pitched deliveries aimed at eliciting mistakes, with close catching positions.",
+      "key_pattern": "Early wickets crucial to derail batting momentum.",
+      "tactical_recommendation": "Maintain disciplined line and length with aggressive field placements to capitalize on batting risks.",
+      "evidence_event_ids": [
+        "EVT_001",
+        "EVT_002"
+      ],
+      "confidence": "medium",
+      "timestamp": {
+        "start_seconds": 5,
+        "end_seconds": 27,
+        "display": "00:05 - 00:27"
+      }
+    },
+    {
+      "phase": "middle overs",
+      "overs": "7-15",
+      "batting_strategy": "Balancing consolidation with selective power hitting and running between wickets.",
+      "bowling_strategy": "Use of spin variations and tighter lines to limit scoring and seek wickets.",
+      "key_pattern": "Spin bowlers securing key wickets through inducing false shots.",
+      "tactical_recommendation": "Bowlers to vary pace and maintain pressure with attacking fields.",
+      "evidence_event_ids": [
+        "EVT_004",
+        "EVT_007"
+      ],
+      "confidence": "medium",
+      "timestamp": {
+        "start_seconds": 250,
+        "end_seconds": 563,
+        "display": "04:10 - 09:23"
+      }
+    },
+    {
+      "phase": "death overs",
+      "overs": "16-20",
+      "batting_strategy": "Accelerating scoring through power hitting, lofted shots and running hard between wickets.",
+      "bowling_strategy": "Implement yorkers, slower balls and defensive field placements to restrict boundaries.",
+      "key_pattern": "Significant boundary hitting, especially sixes, influencing match outcome.",
+      "tactical_recommendation": "Bowling changes and precise execution of variations needed to contain aggression.",
+      "evidence_event_ids": [
+        "EVT_009"
+      ],
+      "confidence": "medium",
+      "timestamp": {
+        "start_seconds": 641,
+        "end_seconds": 655,
+        "display": "10:41 - 10:55"
+      }
+    }
+  ],
+  "overall": {
+    "most_effective_batting_strategy": "Early aggression in powerplay combined with strong middle and death overs hitting.",
+    "most_effective_bowling_strategy": "Using short-pitched bowling and spin variations to take early and middle-over wickets.",
+    "important_captaincy_decisions": [
+      "Employing close fielders early to capitalize on risky shots",
+      "Introducing spin to choke runs and take key wickets in middle overs"
+    ],
+    "main_reason_for_result": "Australia’s ability to seize key wickets while maintaining aggressive batting, particularly Travis Head’s impactful innings, led to their victory.",
+    "evidence_event_ids": [
+      "EVT_002",
+      "EVT_004",
+      "EVT_007",
+      "EVT_009",
+      "EVT_014"
+    ],
+    "key_turning_points_timed": [
+      {
+        "point": "EVT_002: Early wicket of Shubman Gill",
+        "timestamp": {
+          "start_seconds": 5,
+          "end_seconds": 27,
+          "display": "00:05 - 00:27"
+        }
+      },
+      {
+        "point": "EVT_004: Dismissal of Virat Kohli",
+        "timestamp": {
+          "start_seconds": 250,
+          "end_seconds": 263,
+          "display": "04:10 - 04:23"
+        }
+      },
+      {
+        "point": "EVT_007: Wicket of David Warner",
+        "timestamp": {
+          "start_seconds": 541,
+          "end_seconds": 563,
+          "display": "09:01 - 09:23"
+        }
+      },
+      {
+        "point": "EVT_009: Travis Head’s six accelerating innings",
+        "timestamp": {
+          "start_seconds": 641,
+          "end_seconds": 655,
+          "display": "10:41 - 10:55"
+        }
+      }
+    ]
+  }
+}

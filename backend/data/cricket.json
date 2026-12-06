@@ -1,0 +1,429 @@
+{
+ "sport": {
+  "slug": "cricket",
+  "name": "Cricket",
+  "description": "A bat-and-ball team sport where two teams of eleven take turns batting to score runs and bowling and fielding to dismiss the opposition."
+ },
+ "sources": [
+  {
+   "key": "mcc",
+   "title": "Laws of Cricket (2017 Code, current edition)",
+   "publisher": "Marylebone Cricket Club (MCC)",
+   "url": "https://www.lords.org/mcc/the-laws-of-cricket",
+   "version": "2017 Code - verify latest edition",
+   "last_verified_date": null,
+   "license_note": "MCC copyright. Content here is an original paraphrase with reference only."
+  },
+  {
+   "key": "icc",
+   "title": "ICC Men's Playing Conditions",
+   "publisher": "International Cricket Council (ICC)",
+   "url": "https://www.icc-cricket.com/about/cricket/rules-and-regulations/playing-conditions",
+   "version": "verify current",
+   "last_verified_date": null,
+   "license_note": "ICC copyright. Original paraphrase with reference only."
+  }
+ ],
+ "rules": [
+  {
+   "code": "teams-and-innings",
+   "title": "Teams and innings",
+   "category": "match-structure",
+   "source": "mcc",
+   "summary": "Each side has 11 players and bats in turn; an innings ends when 10 are out, overs run out, or the batting side declares.",
+   "explanation": "Two teams take turns. One side bats and tries to score runs while the other bowls and fields. When a batting side's innings ends, the teams swap. In limited-overs matches each side gets one innings capped at a fixed number of overs. In Test matches each side normally gets two innings with no over limit.",
+   "conditions": "An innings ends when 10 batters are out (the last one has no partner), when the over limit is used, or when the captain declares.",
+   "exceptions": "A batter who is absent hurt or retired may be counted differently, so the innings can end with fewer than 10 dismissals.",
+   "example": "A T20 side batting first faces up to 20 overs, then the other side chases.",
+   "reference": "Laws on The players / The innings"
+  },
+  {
+   "code": "over",
+   "title": "The over",
+   "category": "bowling",
+   "source": "mcc",
+   "summary": "An over is six legal deliveries bowled by one bowler from one end.",
+   "explanation": "After six valid balls, the over ends and a different bowler bowls from the other end. A bowler cannot bowl two overs in a row. Wides and no-balls do not count toward the six, so the over takes longer.",
+   "conditions": "Six legal deliveries per over.",
+   "exceptions": "If a bowler is injured mid-over, another bowler finishes the remaining balls.",
+   "example": "If two wides are bowled in an over, the bowler must bowl eight deliveries.",
+   "reference": "Law on The over"
+  },
+  {
+   "code": "scoring-runs",
+   "title": "Scoring runs and boundaries",
+   "category": "scoring",
+   "source": "mcc",
+   "summary": "Runs come from batters running between the wickets, or from a boundary: 4 if the ball reaches the rope along the ground, 6 if it lands beyond it in the air.",
+   "explanation": "Both batters must reach the opposite crease for a run to count. A boundary four is awarded when the ball touches or crosses the boundary after touching the ground; a six when it crosses without bouncing. Extras (wides, no-balls, byes, leg byes) add to the team total.",
+   "conditions": "For a run, both batters ground the bat or body behind the opposite crease.",
+   "exceptions": "A short run, where a batter fails to reach the crease, is not counted.",
+   "example": "A drive that races along the grass to the rope scores 4; a lofted shot clearing the rope scores 6.",
+   "reference": "Laws on Scoring runs / Boundaries"
+  },
+  {
+   "code": "no-ball",
+   "title": "No-ball",
+   "category": "extras",
+   "source": "mcc",
+   "summary": "An illegal delivery, such as overstepping the front line, which gives the batting side an extra run and must be re-bowled.",
+   "explanation": "A delivery is a no-ball if the bowler oversteps the popping crease, if the ball is a dangerous full toss above waist height, or if the field breaks restrictions, among other reasons. The batting side gets one extra run, and the ball is re-bowled. In most limited-overs formats the next ball is a free hit.",
+   "conditions": "Called by the umpire at the time of delivery.",
+   "exceptions": "On a no-ball a batter can only be out by run out, hit the ball twice, or obstructing the field.",
+   "example": "The bowler's front foot lands beyond the crease line, so the umpire signals no-ball.",
+   "reference": "Law on No ball; ICC conditions for free hit"
+  },
+  {
+   "code": "wide-ball",
+   "title": "Wide ball",
+   "category": "extras",
+   "source": "mcc",
+   "summary": "A delivery too far from the batter to be hit by normal means; it gives one extra run and is re-bowled.",
+   "explanation": "The umpire judges whether a ball passes beyond where a batter, standing normally, could reach to play it. A wide adds an extra run and the delivery does not count as one of the six in the over.",
+   "conditions": "Judged by the umpire; guard and position are considered.",
+   "exceptions": "If the batter hits it, it is not a wide.",
+   "example": "A ball well down the leg side that the batter cannot reach is called wide.",
+   "reference": "Law on Wide ball"
+  },
+  {
+   "code": "modes-of-dismissal",
+   "title": "Ways a batter can be out",
+   "category": "dismissal",
+   "source": "mcc",
+   "summary": "Main dismissals: bowled, caught, LBW, run out, stumped, hit wicket, plus rarer ones like timed out and obstructing the field.",
+   "explanation": "Bowled: the ball hits the stumps. Caught: a fielder catches it before it bounces. LBW: see the LBW rule. Run out: the wicket is broken while the batter is out of the crease. Stumped: the wicket-keeper breaks the wicket while the batter is out of the crease having missed the ball. Hit wicket: the batter breaks their own wicket.",
+   "conditions": "The fielding side must appeal and the umpire gives the decision.",
+   "exceptions": "Some dismissals are not available on a no-ball.",
+   "example": "The ball hits the batter's off stump, so the batter is bowled.",
+   "reference": "Laws on the dismissals"
+  },
+  {
+   "code": "lbw",
+   "title": "Leg before wicket (LBW)",
+   "category": "dismissal",
+   "source": "mcc",
+   "summary": "A batter can be out if the ball hits their body (not the bat first) and would have gone on to hit the stumps.",
+   "explanation": "The umpire checks four things: the ball did not pitch outside leg stump; it hit the batter before the bat; the impact was in line with the stumps (or outside off if no shot was offered); and it would have gone on to hit the wicket.",
+   "conditions": "All of the conditions above must be satisfied, and the fielding side must appeal.",
+   "exceptions": "If the ball pitched outside leg stump, the batter cannot be LBW. If the batter hit the ball first, it is not LBW.",
+   "example": "A full ball hits the pad in front of middle stump and tracking shows it hitting the stumps, so the batter is out LBW.",
+   "reference": "Law on Leg before wicket"
+  },
+  {
+   "code": "drs",
+   "title": "Decision Review System (DRS)",
+   "category": "technology",
+   "source": "icc",
+   "summary": "Teams can challenge umpire decisions using ball-tracking, edge detection and replays, with a limited number of reviews.",
+   "explanation": "If a player disagrees with an on-field decision, the captain can ask for a review. A third umpire examines technology. If the original decision is not clearly wrong, it stands, and a failed review usually costs the team one of its reviews.",
+   "conditions": "Review must be requested within a short time limit; number of reviews depends on format.",
+   "exceptions": "Umpire's call: if the ball is only marginally hitting, the original decision stays.",
+   "example": "A batter given out LBW reviews; the replay shows an edge on the bat first, so the decision is overturned.",
+   "reference": "ICC Playing Conditions, DRS clauses"
+  },
+  {
+   "code": "results",
+   "title": "How a match is won",
+   "category": "result",
+   "source": "mcc",
+   "summary": "The side with more runs wins; it wins by runs if it batted first, or by wickets remaining if it chased the target.",
+   "explanation": "Matches can also be tied (equal runs) or drawn (time runs out in a multi-day game). Limited-overs ties are usually settled by a Super Over.",
+   "conditions": "Chasing side wins when it passes the target.",
+   "exceptions": "Rain-affected games may use a revised target (DLS method).",
+   "example": "A team scoring 180 defends it; the chasers finish on 150 and lose by 30 runs.",
+   "reference": "Law on The result"
+  },
+  {
+   "code": "powerplay",
+   "title": "Powerplay fielding restrictions",
+   "category": "limited-overs",
+   "source": "icc",
+   "summary": "In the opening overs of limited-overs matches, only a few fielders may be outside the inner circle.",
+   "explanation": "This encourages attacking batting early in the innings. The number of overs and fielders allowed outside the circle depend on the format (T20 or ODI).",
+   "conditions": "Format-specific; check the current playing conditions for exact figures.",
+   "exceptions": "None beyond the format differences.",
+   "example": "In a T20 the first six overs are the powerplay.",
+   "reference": "ICC Playing Conditions"
+  }
+ ],
+ "concepts": [
+  {
+   "term": "Wicket",
+   "definition": "Either the three stumps with two bails on top at each end of the pitch, or the dismissal of a batter.",
+   "example": "The bowler took 3 wickets.",
+   "source": "mcc"
+  },
+  {
+   "term": "Pitch",
+   "definition": "The 22-yard strip in the centre of the field where bowling and batting happen.",
+   "example": "The pitch was dry and helped the spinners.",
+   "source": "mcc"
+  },
+  {
+   "term": "Crease",
+   "definition": "White lines marked around the stumps that decide where batters are safe and where bowlers must deliver from.",
+   "example": "The batter dived to get his bat inside the crease.",
+   "source": "mcc"
+  },
+  {
+   "term": "Duck",
+   "definition": "When a batter is out without scoring any run.",
+   "example": "He was out for a duck on the first ball.",
+   "source": "mcc"
+  },
+  {
+   "term": "Maiden over",
+   "definition": "An over in which the batting side scores no runs off the bat.",
+   "example": "A tight maiden over put pressure on the batters.",
+   "source": "mcc"
+  },
+  {
+   "term": "Yorker",
+   "definition": "A ball bowled to land right at the batter's feet, hard to hit.",
+   "example": "The death-over specialist landed a yorker on the base of leg stump.",
+   "source": "mcc"
+  },
+  {
+   "term": "Bouncer",
+   "definition": "A short-pitched ball that rises towards the batter's head or chest.",
+   "example": "The fast bowler tested him with a bouncer.",
+   "source": "mcc"
+  },
+  {
+   "term": "Googly",
+   "definition": "A leg spinner's delivery that turns the opposite way from a normal leg break.",
+   "example": "The batter was fooled by the googly.",
+   "source": "mcc"
+  },
+  {
+   "term": "Declaration",
+   "definition": "When the batting captain ends their own innings early, usually in Tests.",
+   "example": "The captain declared on 350/6.",
+   "source": "mcc"
+  },
+  {
+   "term": "Strike rate",
+   "definition": "Runs scored by a batter per 100 balls faced.",
+   "example": "30 runs off 20 balls is a strike rate of 150.",
+   "source": "icc"
+  },
+  {
+   "term": "Economy rate",
+   "definition": "Average number of runs a bowler concedes per over.",
+   "example": "18 runs in 3 overs is an economy of 6.",
+   "source": "icc"
+  },
+  {
+   "term": "Free hit",
+   "definition": "The delivery after a no-ball in limited-overs cricket, where the batter can only be out in limited ways.",
+   "example": "He hit the free hit for six.",
+   "source": "icc"
+  }
+ ],
+ "positions": [
+  {
+   "name": "Bowler",
+   "field_location": "Runs in from one end and delivers from beside the stumps at the bowling end.",
+   "responsibilities": "Deliver the ball to dismiss batters and restrict runs; fast and spin bowlers have different roles.",
+   "strategic_purpose": "Create wickets and pressure through line, length, variation and pace."
+  },
+  {
+   "name": "Wicket-keeper",
+   "field_location": "Behind the batter's stumps.",
+   "responsibilities": "Catch balls the batter misses, take stumpings and run outs, and direct fielders.",
+   "strategic_purpose": "Convert chances into dismissals; the only fielder allowed to wear gloves."
+  },
+  {
+   "name": "Slip",
+   "field_location": "In a line beside the wicket-keeper on the off side.",
+   "responsibilities": "Catch edges from the bat.",
+   "strategic_purpose": "Catching positions for fast bowling, where edges are common."
+  },
+  {
+   "name": "Point and Cover",
+   "field_location": "Square of the wicket on the off side.",
+   "responsibilities": "Stop and field drives and cuts.",
+   "strategic_purpose": "Save runs and make run outs."
+  },
+  {
+   "name": "Mid-off and Mid-on",
+   "field_location": "Straight ground near the bowler, off and leg side respectively.",
+   "responsibilities": "Stop straight drives and take catches.",
+   "strategic_purpose": "Block the main scoring zone down the ground."
+  },
+  {
+   "name": "Square leg and Mid-wicket",
+   "field_location": "Leg side near the batter's side.",
+   "responsibilities": "Field pulls and flicks.",
+   "strategic_purpose": "Control leg-side scoring."
+  },
+  {
+   "name": "Fine leg and Third man",
+   "field_location": "Near the boundary behind the wicket on leg and off sides.",
+   "responsibilities": "Stop glances and edges to the boundary.",
+   "strategic_purpose": "Prevent boundaries behind the batter."
+  },
+  {
+   "name": "Long-on and Long-off",
+   "field_location": "On the boundary straight behind the bowler.",
+   "responsibilities": "Catch lofted shots and stop sixes and fours.",
+   "strategic_purpose": "Protect the boundary against big hitters."
+  },
+  {
+   "name": "Opening batter",
+   "field_location": "At the crease facing the new ball.",
+   "responsibilities": "Face the new ball and build a base for the innings.",
+   "strategic_purpose": "See off the best bowling and set the platform."
+  },
+  {
+   "name": "All-rounder",
+   "field_location": "Bats and bowls.",
+   "responsibilities": "Contribute with both bat and ball.",
+   "strategic_purpose": "Balance the team and give captains options."
+  }
+ ],
+ "modules": [
+  {
+   "title": "What is cricket?",
+   "level": "beginner",
+   "description": "The big picture of the game.",
+   "topics": [
+    {
+     "title": "Introduction to cricket",
+     "content": "Two teams of eleven take turns: one bats to score runs, the other bowls and fields to get batters out. After both sides have batted, the team with more runs wins. Formats: T20 (20 overs each), ODI (50 overs each) and Test (multi-day, two innings each)."
+    }
+   ]
+  },
+  {
+   "title": "Equipment and ground",
+   "level": "beginner",
+   "description": "What you need and where it is played.",
+   "topics": [
+    {
+     "title": "Equipment and the playing area",
+     "content": "A hard leather ball, a wooden bat, three stumps with two bails at each end, pads, gloves and helmet for batters. The oval field has a 22-yard pitch in the middle, creases drawn around the stumps, a boundary rope and often an inner fielding circle."
+    }
+   ]
+  },
+  {
+   "title": "Rules and scoring",
+   "level": "beginner",
+   "description": "How runs and wickets work.",
+   "topics": [
+    {
+     "title": "Scoring runs, overs and extras",
+     "content": "Batters run between the wickets or hit boundaries for 4 and 6. An over is six legal balls. Wides and no-balls give extras and are re-bowled. Ten wickets ends an innings."
+    }
+   ]
+  },
+  {
+   "title": "Player positions",
+   "level": "beginner",
+   "description": "Who stands where.",
+   "topics": [
+    {
+     "title": "Understanding fielding positions",
+     "content": "Fielders are named by where they stand relative to the batter: slips and keeper behind, point and cover on the off side, mid-wicket and square leg on the leg side, and boundary riders like long-on. The captain moves them depending on the bowler and batter."
+    }
+   ]
+  },
+  {
+   "title": "Gameplay",
+   "level": "intermediate",
+   "description": "How a match flows.",
+   "topics": [
+    {
+     "title": "A match from toss to result",
+     "content": "The captains toss a coin; the winner chooses to bat or bowl. Openers face the new ball, bowlers change every over, fielders are repositioned, and the innings ends by wickets, overs or declaration. Then the other team chases the target."
+    }
+   ]
+  },
+  {
+   "title": "Common strategies",
+   "level": "intermediate",
+   "description": "How teams plan.",
+   "topics": [
+    {
+     "title": "Batting and bowling plans",
+     "content": "Batters build a platform then accelerate. Bowlers use line and length, change pace, and set traps with field placement. Captains pick bowlers for matchups and use powerplay overs wisely."
+    }
+   ]
+  },
+  {
+   "title": "Advanced concepts",
+   "level": "advanced",
+   "description": "Deeper details.",
+   "topics": [
+    {
+     "title": "DRS, DLS and tactics",
+     "content": "The Decision Review System lets teams challenge on-field calls using ball tracking and edge detection. The DLS method sets fair targets when rain shortens a match. Advanced tactics include matchups, spin in the middle overs and death-over yorkers."
+    }
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "title": "LBW explained",
+   "rule": "lbw",
+   "description": "Shows how ball path decides an LBW.",
+   "scenes": [
+    "Top view: pitch, stumps and a batter at the crease.",
+    "Ball pitches in line, hits pad, dotted line continues to the stumps.",
+    "Show a version where the ball pitches outside leg stump: marked not out.",
+    "Show a version where the bat hits first: marked not out."
+   ],
+   "labels": [
+    "Off stump",
+    "Middle stump",
+    "Leg stump",
+    "Impact point",
+    "Pitching point"
+   ],
+   "duration_seconds": 40,
+   "asset_url": "placeholder://animations/cricket/lbw"
+  },
+  {
+   "title": "Fielding positions map",
+   "topic": "Understanding fielding positions",
+   "description": "Overhead view of the field with each position labelled.",
+   "scenes": [
+    "Empty oval with pitch and boundary rope.",
+    "Highlight the off side then the leg side.",
+    "Pop in positions one by one with names.",
+    "Switch to an attacking and a defensive field."
+   ],
+   "labels": [
+    "Slip",
+    "Point",
+    "Cover",
+    "Mid-off",
+    "Mid-on",
+    "Mid-wicket",
+    "Square leg",
+    "Fine leg",
+    "Third man",
+    "Long-on",
+    "Long-off"
+   ],
+   "duration_seconds": 60,
+   "asset_url": "placeholder://animations/cricket/fielding-map"
+  },
+  {
+   "title": "Overs and extras",
+   "rule": "over",
+   "description": "How wides and no-balls change the over.",
+   "scenes": [
+    "Counter showing balls 1 to 6.",
+    "A wide is bowled and the counter stays still.",
+    "A no-ball is bowled with a front-foot line cut-in.",
+    "Over completes after six legal balls."
+   ],
+   "labels": [
+    "Popping crease",
+    "Legal ball counter"
+   ],
+   "duration_seconds": 30,
+   "asset_url": "placeholder://animations/cricket/over-extras"
+  }
+ ]
+}

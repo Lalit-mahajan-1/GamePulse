@@ -1,0 +1,793 @@
+{
+  "match_metadata": {
+    "match_id": "MATCH_001",
+    "sport": "cricket",
+    "format": null,
+    "tournament": null,
+    "team_a": null,
+    "team_b": null,
+    "venue": null,
+    "match_date": null,
+    "video_id": null,
+    "video_duration_seconds": null,
+    "language": null,
+    "transcript_source": "video"
+  },
+  "commentary_segments": [
+    {
+      "segment_id": "COM_001",
+      "timestamp": {
+        "start_seconds": 5,
+        "end_seconds": 27
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Down the pitch, down the ground for first boundary off the bat of Rohit Sharma. Who else? Now, that's a a little bit of a hack, very unlike Rohit Sharma, but he'll take it. And more intent from the Indian captain. >> [cheering] >> Very clear message. >> Oh, he's belted that. The first one didn't carry to the man in the deep. This has carried all the way into the crowd. In the air, gone. Straight to mid-on. First wicket for Australia and start start a massive moment. Shubman Gill goes.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Rohit Sharma", "Shubman Gill"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_002",
+      "timestamp": {
+        "start_seconds": 44,
+        "end_seconds": 89
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "I don't [cheering] think it was going to be that short, but doesn't get the elevation. Australia strike. >> But floaty, put in the slot, and put into the crowd from Rohit Sharma. Short ball, oh, nailed. Nailed, don't run. Virat Kohli, that is four. Sweet. >> He cut short for four. That's high. That's so high. And it's so far back. >> [cheering] >> That is just exquisite use of the feet. Doesn't make any kind of mistake. A miss-hit. Finally a miss-hit. It's been a moment. COME IN. ONE OF THE GREAT CATCHES UNDER PRESSURE YOU WILL EVER SEE. MY GOODNESS GRACIOUS ME. Comes down the wicket and tries to play the odds. See how much ground Travis Head covered. That is a wonderful catch. >> Travis Head then Rohit Sharma. That was a tremendous catch under pressure. Pitch continues to be good for batting. Another four picked up by an Indian batter. 80 for two.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Rohit Sharma", "Virat Kohli", "Travis Head"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_003",
+      "timestamp": {
+        "start_seconds": 130,
+        "end_seconds": 153
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Got touch there. Yes, THERE IS. YES, THERE IS. AUSTRALIA ON FIRE HERE. THEY'VE GOT THREE IN THE FIRST 11 OVERS. INDIA are reeling a wee bit.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_004",
+      "timestamp": {
+        "start_seconds": 153,
+        "end_seconds": 183
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Maybe not. Just played inside the line, sitting back in the crease. Another batter in form's gone. Such a gift for Zampa. And they keep it to a single. More good out-fielding from the Australians. Great timing.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Zampa"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_005",
+      "timestamp": {
+        "start_seconds": 183,
+        "end_seconds": 219
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Cut away backward at point. 320 at the point. I think both sides are aware of how this game is being played. I think Australia are aware. Even taking five runs an over in singles, they should be looking to do at least five runs in singles. This over is three runs only. We're at the halfway point in the innings.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_006",
+      "timestamp": {
+        "start_seconds": 219,
+        "end_seconds": 238
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Kohli gets to 50. And the stadium finds its voice.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Kohli"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_007",
+      "timestamp": {
+        "start_seconds": 238,
+        "end_seconds": 250
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "He's getting at almost 90.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Kohli"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_008",
+      "timestamp": {
+        "start_seconds": 250,
+        "end_seconds": 263
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Oh, he's gone here. Inside edge. Back onto the stumps. And this is a massive blow.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Kohli"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "wicket"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_009",
+      "timestamp": {
+        "start_seconds": 263,
+        "end_seconds": 272
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Dances for a single. And he'll make it. And a huge roar.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_010",
+      "timestamp": {
+        "start_seconds": 272,
+        "end_seconds": 284
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "KL Rahul gets to his 50.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["KL Rahul"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_011",
+      "timestamp": {
+        "start_seconds": 284,
+        "end_seconds": 297
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "This time there seems to be an obvious nick. Jadeja is walking back. There's the boundary that we were anticipating.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Jadeja"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_012",
+      "timestamp": {
+        "start_seconds": 297,
+        "end_seconds": 310
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Oh, good ball. Good ball. Finger will go up.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_013",
+      "timestamp": {
+        "start_seconds": 310,
+        "end_seconds": 346
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Oh, went for the big one. Went for the big one. Got the edge. Oh, that could be close. The finger will go up. Oh, that should be taken. That should be taken and that's the last flicker of hope.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "wicket"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_014",
+      "timestamp": {
+        "start_seconds": 346,
+        "end_seconds": 430
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "We will have a boundary. Let's wait and see. Here it goes. [cheering] High in the air. Will fall short. They wanted to come back for a second. They have no choice. They've got to keep going. RUN OUT OF THE NON-STRIKER'S END. One of the longest run outs, but they had to go for it. And India will finish with 240. They will be happy with their afternoon's work. The first 10 overs in which India made 80 and the rest in which India struggled [music] in spite of that partnership.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "run_out"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_015",
+      "timestamp": {
+        "start_seconds": 500,
+        "end_seconds": 530
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Obviously, man of the match in the semi-final is David Warner. Away we go. Immediate swing and edge to two slips. SAY IT'S YOURS. IT'S YOURS. NEITHER GOES for it. It's swung and it goes to the rope. BEAUTIFULLY DRIVEN BY TRAVIS HEAD. HE TOOK A STEP. Blasted again. Not timed, but it's into the gap. It's a powerful start from Australia. Got to see it land.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["David Warner", "Travis Head"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_016",
+      "timestamp": {
+        "start_seconds": 541,
+        "end_seconds": 563
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Edge taken. Zampa gets the big wicket. He's had a wonderful tournament. The stadium is on its feet. And David Warner departs.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Zampa", "David Warner"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "wicket"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_017",
+      "timestamp": {
+        "start_seconds": 563,
+        "end_seconds": 590
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "He got Rachin Ravindra early in his spell against New Zealand. Got seven that game. Warner looking for the one that's wide. Lovely catch here from Gujarat. Made it a much tougher catch than you'll see. It came quickly to him. This time making amends.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Rachin Ravindra", "Warner"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_018",
+      "timestamp": {
+        "start_seconds": 590,
+        "end_seconds": 605
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Again, the swing down the leg side. Rahul can't get to it.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Rahul"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_019",
+      "timestamp": {
+        "start_seconds": 605,
+        "end_seconds": 623
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Oh, that is big for Mitchell Marsh. SILENCES THE CROWD. FINGER goes up. Got him. Smith goes.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Mitchell Marsh", "Smith"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "wicket"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_020",
+      "timestamp": {
+        "start_seconds": 623,
+        "end_seconds": 641
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Rohit did something different. >> [cheering] >> Nice touch.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Rohit"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_021",
+      "timestamp": {
+        "start_seconds": 641,
+        "end_seconds": 655
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Looked it straight. He hit straight down the ground off the back foot. Lovely. Lovely shot. All the way for six for Travis Head.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Travis Head"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "boundary_six"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_022",
+      "timestamp": {
+        "start_seconds": 655,
+        "end_seconds": 670
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "It's so easily done. Oh, he was waiting for that. He was waiting for that. He gave himself a bit of room. He sat back and he's belted it for four.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Travis Head"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "boundary_four"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_023",
+      "timestamp": {
+        "start_seconds": 670,
+        "end_seconds": 682
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Amazing. 50 for Travis Head. What a World Cup he is having. It started with a hundred.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Travis Head"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_024",
+      "timestamp": {
+        "start_seconds": 682,
+        "end_seconds": 695
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Up and over. What a shot that is.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_025",
+      "timestamp": {
+        "start_seconds": 695,
+        "end_seconds": 735
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "At 47 for three. That's turned. And such is the passage of play at the moment that it takes an edge and goes for four. It's two, maybe three overs here. Finds open space on the on side. One bounce for four.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "boundary_four"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_026",
+      "timestamp": {
+        "start_seconds": 735,
+        "end_seconds": 758
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Head lofts him away. Times it nicely. Calls through for a single. Needs to hurry. A HUNDRED FOR TRAVIS HEAD ON THE BIGGEST OF STAGES. He joins the legends Ponting and Gilchrist as an Australian to make a hundred IN A WORLD CUP FINAL.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Travis Head", "Ponting", "Gilchrist"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_027",
+      "timestamp": {
+        "start_seconds": 758,
+        "end_seconds": 767
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Here goes long and HIGH OVER THE LEG SIDE.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_028",
+      "timestamp": {
+        "start_seconds": 767,
+        "end_seconds": 778
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "And he goes again. Long on is a spectator.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_029",
+      "timestamp": {
+        "start_seconds": 778,
+        "end_seconds": 795
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Oh, superb shot this. Great timing and a great way to bring up a half century. He's taken this time, but it's been such an important innings for Marnus Labuschagne.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Marnus Labuschagne"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_030",
+      "timestamp": {
+        "start_seconds": 795,
+        "end_seconds": 810
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "That's gone away fine into the fence. And here he goes. He's taken in the deep.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Marnus Labuschagne"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "boundary_four"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_031",
+      "timestamp": {
+        "start_seconds": 810,
+        "end_seconds": 840
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Bang. He'll come back for two. AND AUSTRALIA WIN THE WORLD Cup for the sixth time. And in front of a hundred and twenty thousand people, they've upstaged the home team. The boys down there doing great job. This is the situation, folks. Here Australia have won it >> [music] >> India. Champions. >> [cheering] One and all.",
+      "innings": null,
+      "over": null,
+      "ball": null,
+      "players_mentioned": ["Australia", "India"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "match_result"
+      },
+      "information_type": "post_match_analysis",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "time_slot": {
+      "start": "00:00:06",
+      "end": "00:01:01"
+    },
+    "title": "Early Argentina Attack and Player Struggles",
+    "priority": "medium",
+    "description": "Otamendi marks Camavinga while Kingsley Coman struggles on the near side. De Paul and Messi initiate swift attacking plays. Messi showcases excellent footwork on the far touchline. Early physical challenges, including Coman's injury, mark an intense start."
+  },
+  {
+    "time_slot": {
+      "start": "00:02:29",
+      "end": "00:03:17"
+    },
+    "title": "Penalty Awarded to France",
+    "priority": "high",
+    "description": "Kolo Muani wins a penalty after Otamendi fouls him in the box. VAR confirms the referee's decision, keeping the call intact. Griezmann is off the field, causing uncertainty about the penalty taker. The moment shifts momentum towards France."
+  },
+  {
+    "time_slot": {
+      "start": "00:03:17",
+      "end": "00:04:25"
+    },
+    "title": "Mbappé Scores Penalty, Revives France Hopes",
+    "priority": "high",
+    "description": "Mbappé confidently executes the penalty, sending the crowd into frenzy. His goal energizes the French team and their fans. Argentina shows signs of nervousness as the lead narrows. The stage is set for a tense final phase."
+  },
+  {
+    "time_slot": {
+      "start": "00:04:25",
+      "end": "00:05:25"
+    },
+    "title": "France Equalizes Through Mbappé's Volley",
+    "priority": "high",
+    "description": "France pushes forward with Coman and others leading attacks. Mbappé displays brilliance scoring a stunning volley to equalize. The goal stuns Argentina and shifts momentum significantly. This moment is pivotal in the World Cup final."
+  },
+  {
+    "time_slot": {
+      "start": "00:05:25",
+      "end": "00:06:27"
+    },
+    "title": "Post Equalizer Reactions and Golden Boot Race",
+    "priority": "medium",
+    "description": "Deschamps experiences renewed hope after Mbappé's two goals. Mbappé leads the golden boot with 7 World Cup goals, ahead of Messi's 6. The match intensity increases with shocks continuing. Both teams prepare for the final critical minutes."
+  },
+  {
+    "time_slot": {
+      "start": "00:06:27",
+      "end": "00:08:01"
+    },
+    "title": "Closing Minutes Before Extra Time",
+    "priority": "medium",
+    "description": "Key players like Tagliafico, De Paul, and Alvarez feature prominently. Defensive actions intensify, with players trying to control the ball. France gains momentum as Mbappé and Kolo Muani launch attacks. Argentina appears deflated by the turn of events."
+  }
+]

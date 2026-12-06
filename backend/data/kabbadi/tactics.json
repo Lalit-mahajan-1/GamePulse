@@ -1,0 +1,245 @@
+{
+  "match_id": "SLK_FINAL_001",
+  "tactics_timeline": [
+    {
+      "event_id": "EVT_001",
+      "timestamp": {
+        "start_seconds": 16,
+        "end_seconds": 60,
+        "display": "00:16 - 01:00"
+      },
+      "commentary_segment_id": "SEG_002",
+      "raiding_strategy": {
+        "technique": "holding rotation and multi-point raid",
+        "description": "Raider Kumarjit advanced with rotation technique to confuse defenders and touch multiple players.",
+        "risk_level": "medium",
+        "observations": [
+          "Raider exploited rotational movement to avoid being tackled.",
+          "Multiple points scored indicates effective raid execution."
+        ]
+      },
+      "defensive_strategy": {
+        "formation": "holding rotation right defense",
+        "strategy": "Defenders attempted to contain the raider using a rotational formation and pressure on the raid zone.",
+        "defensive_response": "Initially presence but unable to prevent multiple touches."
+      },
+      "player_analysis": [
+        {
+          "player_name": "Kumarjit",
+          "role": "raider",
+          "action": "executed holding rotation, multi-point touches",
+          "performance": "successful multi-point raid"
+        },
+        {
+          "player_name": "Moan",
+          "role": "defender",
+          "action": "held position but was touched",
+          "performance": "partially effective defense"
+        },
+        {
+          "player_name": "Pankage Moi Kamal",
+          "role": "defender",
+          "action": "part of defensive formation but touched",
+          "performance": "defense breached"
+        }
+      ],
+      "match_context": {
+        "phase": "early in match",
+        "pressure_level": "medium",
+        "strategic_importance": "early momentum gaining phase"
+      },
+      "tactical_insight": {
+        "what_happened": "Raider successfully scored multiple points using rotational movement and quick touches.",
+        "why_it_matters": "Established momentum and placed pressure on defenders early.",
+        "possible_strategy": "Raider used tactical rotation to disrupt defensive cohesion, then rapidly touched multiple defenders to maximize score.",
+        "evidence": [
+          "Transcript reference to 'holding rotation right defense'",
+          "Commentary describing multi-point raid and cheering emphasizing success"
+        ],
+        "confidence": "high"
+      }
+    },
+    {
+      "event_id": "EVT_002",
+      "timestamp": {
+        "start_seconds": 61,
+        "end_seconds": 100,
+        "display": "01:01 - 01:40"
+      },
+      "commentary_segment_id": "SEG_003",
+      "raiding_strategy": {
+        "technique": "escape route attempt",
+        "description": "Raider attempted to escape tight defense using an unclear route described as 'escape route unpossible.'",
+        "risk_level": "high"
+      },
+      "defensive_strategy": {
+        "formation": "defense form Sri Lanka",
+        "strategy": "Established solid defense to prevent raider escape with tackle attempts.",
+        "defensive_response": "Successful advanced tackle stopped raid."
+      },
+      "player_analysis": [
+        {
+          "role": "raider",
+          "action": "attempted escape but tackled",
+          "performance": "unsuccessful raid"
+        },
+        {
+          "player_name": "Deep Shanker",
+          "role": "defender",
+          "action": "executed advanced tackle",
+          "performance": "successful and crucial"
+        }
+      ],
+      "match_context": {
+        "phase": "early/mid match",
+        "pressure_level": "high",
+        "strategic_importance": "stopping momentum of raiding team"
+      },
+      "tactical_insight": {
+        "what_happened": "Defenders formed a strong tackle and prevented raider escape.",
+        "why_it_matters": "Defense halted raiding momentum and earned points.",
+        "possible_strategy": "Use of advanced tackle to block raider’s escape routes effectively.",
+        "evidence": [
+          "Commentary phrases like 'advanced tackle', 'defense form Sri Lanka', 'escape route unpossible bro'"
+        ],
+        "confidence": "medium"
+      }
+    },
+    {
+      "event_id": "EVT_003",
+      "timestamp": {
+        "start_seconds": 380,
+        "end_seconds": 390,
+        "display": "06:20 - 06:30"
+      },
+      "commentary_segment_id": "SEG_004",
+      "raiding_strategy": {
+        "technique": "do or die raid",
+        "description": "Critical raid described as 'Do or Die' implying high pressure to score after failed raids.",
+        "risk_level": "very high"
+      },
+      "defensive_strategy": {
+        "strategy": "Super tackle formation triggered by reduced defenders.",
+        "defensive_response": "Successful Super Tackle executed."
+      },
+      "player_analysis": [
+        {
+          "role": "raider",
+          "action": "executed high pressure raid",
+          "performance": "failed or restricted"
+        },
+        {
+          "role": "defenders",
+          "action": "executed super tackle",
+          "performance": "highly effective defensive effort"
+        }
+      ],
+      "match_context": {
+        "phase": "mid first half",
+        "pressure_level": "very high",
+        "strategic_importance": "momentum shift in favor of defenders"
+      },
+      "tactical_insight": {
+        "what_happened": "Defensive squad overcame raider's high-risk attack with a super tackle.",
+        "why_it_matters": "Strong defensive plays under pressure can swing match momentum.",
+        "possible_strategy": "Defensive discipline and coordination in low player count situation to stop vital raids.",
+        "evidence": [
+          "References to 'Do or die', 'super tackle', and crowd cheering indicating pivotal moment"
+        ],
+        "confidence": "high"
+      }
+    },
+    {
+      "event_id": "EVT_006",
+      "timestamp": {
+        "start_seconds": 690,
+        "end_seconds": 720,
+        "display": "11:30 - 12:00"
+      },
+      "commentary_segment_id": "SEG_005",
+      "match_context": {
+        "phase": "post-match",
+        "pressure_level": "none",
+        "strategic_importance": "tournament conclusion and awards"
+      },
+      "tactical_insight": {
+        "what_happened": "Award ceremony and trophy presentation to Suji Singh and Indian team.",
+        "why_it_matters": "Recognition of performance and championship conclusion.",
+        "evidence": [
+          "Transcript details of trophy handover and championship winner announcement"
+        ],
+        "confidence": "high"
+      }
+    }
+  ],
+  "tactics_without_timestamp": [
+    {
+      "event_id": "EVT_004",
+      "raiding_strategy": {
+        "technique": "bonus point scoring",
+        "description": "Raider Shind earned bonus point in raid indicating strategic utilization of bonus line.",
+        "risk_level": "low to medium"
+      },
+      "defensive_strategy": {
+        "strategy": "Failed to prevent bonus point",
+        "defensive_response": "Defenders likely out of optimal position."
+      },
+      "player_analysis": [
+        {
+          "player_name": "Shind",
+          "role": "raider",
+          "action": "earned bonus point",
+          "performance": "effective and opportunistic"
+        }
+      ],
+      "match_context": {
+        "phase": "mid",
+        "pressure_level": "medium",
+        "strategic_importance": "incremental points to maintain momentum"
+      },
+      "tactical_insight": {
+        "what_happened": "Raider capitalized on bonus opportunity to add to team’s score.",
+        "why_it_matters": "Bonus points can be crucial in a close match scenario.",
+        "possible_strategy": "Quick assessment of defender positions and exploiting bonus line for extra points.",
+        "evidence": [
+          "Mentions of 'bonus [cheering]', raider name 'Shind' during point scoring"
+        ],
+        "confidence": "medium"
+      }
+    },
+    {
+      "event_id": "EVT_005",
+      "raiding_strategy": {
+        "technique": "super raid",
+        "description": "Raider Kamal scored multiple points and a bonus, executing a high-value super raid.",
+        "risk_level": "high"
+      },
+      "defensive_strategy": {
+        "strategy": "Defense overwhelmed by raid.",
+        "defensive_response": "Unable to prevent multi-point raid."
+      },
+      "player_analysis": [
+        {
+          "player_name": "Kamal",
+          "role": "raider",
+          "action": "super raid with multiple touches and bonus",
+          "performance": "highly successful raid"
+        }
+      ],
+      "match_context": {
+        "phase": "mid to late match",
+        "pressure_level": "high",
+        "strategic_importance": "potential match changing play"
+      },
+      "tactical_insight": {
+        "what_happened": "Raider Kamal secured multiple points and a bonus creating significant advantage.",
+        "why_it_matters": "Super raids demoralize defenders and boost raiding team confidence.",
+        "possible_strategy": "Acceleration and evasion to bypass defenders, capitalizing on numerical advantage or gaps.",
+        "evidence": [
+          "References to 'super maxionship', 'bonus running superind'"
+        ],
+        "confidence": "high"
+      }
+    }
+  ]
+}

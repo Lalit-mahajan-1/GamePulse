@@ -1,0 +1,232 @@
+{
+  "match_metadata": {
+    "match_id": "FOOT_001",
+    "sport": "football",
+    "competition": null,
+    "team_a": null,
+    "team_b": null,
+    "venue": null,
+    "match_date": null,
+    "video_id": null,
+    "video_duration_seconds": null,
+    "language": null,
+    "transcript_source": "video"
+  },
+  "commentary_segments": [
+    {
+      "segment_id": "COM_001",
+      "timestamp": {
+        "start_seconds": 6,
+        "end_seconds": 61
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Otamendi here is Camavinga from left back. Thuram from left wing. Kingsley Coman on this near side is really struggling. Tchouaméni All too comfortable for Molina. Messi Off goes the hard-running De Paul. Messi [cheering] De Paul's been upended. Oh, footwork from Messi though as well on that far touchline. >> [cheering] >> Heard the shriek of pain from up here. They go to De Paul has needed a robust pair of shin pads today. Yeah, just gets caught above the knee there Kingsley Coman and he is struggling to shake it off. Messi De Paul Mac Allister Fernández Messi De Paul Messi wanted it cut back. Mac Allister Fernández De Paul >> [cheering] >> Argentina now with a bit of a strut, a bit of a swagger. >> [cheering] >> They are starting to toy with a nation which has the look of outgoing world champions. >> Yeah, certainly no sign of uh Argentina loosening their grip on this match. They can see the big prize. Kempes of '78 luxuriating in the lead of 2022.",
+      "match_context": {
+        "half": null,
+        "match_minute": null,
+        "added_time": null,
+        "score": null
+      },
+      "players_mentioned": [
+        "Otamendi",
+        "Camavinga",
+        "Thuram",
+        "Kingsley Coman",
+        "Tchouaméni",
+        "Molina",
+        "Messi",
+        "De Paul",
+        "Mac Allister",
+        "Fernández"
+      ],
+      "teams_mentioned": [],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_002",
+      "timestamp": {
+        "start_seconds": 149,
+        "end_seconds": 197
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Over the top by Mbappé chased by Kolo Muani and Kolo Muani has got into the box. HE'S GOT A PENALTY. HE'S GOT A WAY BACK FOR FRANCE. OTAMENDI HAD A TUG. So hold on. Just hold on. Very similar actually to the one on Di María. A little tangle of legs in there just there. And again VAR aren't going to overrule the ref here. And France well, they've got a squeak of a chance they convert this one. Well, Griezmann is off the field. So there is a conversation about who takes it. I suspect a short one.",
+      "match_context": {
+        "half": null,
+        "match_minute": null,
+        "added_time": null,
+        "score": null
+      },
+      "players_mentioned": [
+        "Mbappé",
+        "Kolo Muani",
+        "Otamendi",
+        "Di María",
+        "Griezmann"
+      ],
+      "teams_mentioned": ["France"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "penalty"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_003",
+      "timestamp": {
+        "start_seconds": 197,
+        "end_seconds": 265
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "His name is Kylian. Messi has had his say from that very spot. Now Kylian Mbappé. He likes to go top corner as you saw on that graphic. What will he do here? Mbappé compelled, obliged. FRANCE JUST MIGHT. MBAPPé WITH THRUST. A PRESIDENT ON HIS FEET. A superstar re-enlivened. A NATION RE-INFUSED WITH HOPE. YEAH. JUST MAYBE. SHEER POWER did for Emi Martínez there. We'd almost written the France team off here. Almost. >> [cheering] >> And here is a test of Argentine nerve. >> [cheering]",
+      "match_context": {
+        "half": null,
+        "match_minute": null,
+        "added_time": null,
+        "score": null
+      },
+      "players_mentioned": ["Kylian Mbappé", "Messi", "Emi Martínez"],
+      "teams_mentioned": ["France", "Argentina"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "penalty_attempt"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_004",
+      "timestamp": {
+        "start_seconds": 265,
+        "end_seconds": 325
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": ">> They were on the cusp of strut and swagger. They were ticking towards the last 10 minutes. They had a hand on the trophy. They still have a lead but it is slender. It is vulnerable. All of a sudden Scaloni looks anxious down in that technical area. What have France got left? Slung forward by Upamecano. Out by Otamendi. These 10 minutes of love last a lifetime for Argentina. Messi can't keep it from Coman and Coman can go the other way. RABIOT MBAPPé THURAM MBAPPé! [screaming] OH, WOW!",
+      "match_context": {
+        "half": null,
+        "match_minute": null,
+        "added_time": null,
+        "score": null
+      },
+      "players_mentioned": [
+        "Scaloni",
+        "Upamecano",
+        "Otamendi",
+        "Messi",
+        "Coman",
+        "Rabiot",
+        "Mbappé",
+        "Thuram"
+      ],
+      "teams_mentioned": ["Argentina", "France"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_005",
+      "timestamp": {
+        "start_seconds": 325,
+        "end_seconds": 387
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "HE IS AN AWESOME FORCE OF NATURE. BRUTAL AND BRILLIANT. [screaming] IT'S TWO EACH IN THE WORLD CUP FINAL. >> WOW, WHEN YOU WANT YOUR TOP MAN, your superstar to come to the fore Kylian Mbappé does exactly that. When it comes to him, I think no. Don't volley it from there. Take a touch or two. BUT SUCH IS THE confidence of this player even WHEN HE'S HARDLY HAD A SNIFF. What about that for a connection? What a volley. What a moment in this World Cup final. Incredible. 97 seconds between Mbappé's penalty and his ferocious volley. DESCHAMPS IS LIVING A NEW LIFE. There's how IT IS TO BE FRENCH NOW. >> [cheering]",
+      "match_context": {
+        "half": null,
+        "match_minute": null,
+        "added_time": null,
+        "score": "2-2"
+      },
+      "players_mentioned": ["Kylian Mbappé", "Deschamps"],
+      "teams_mentioned": ["France"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": "goal"
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    },
+    {
+      "segment_id": "COM_006",
+      "timestamp": {
+        "start_seconds": 387,
+        "end_seconds": 481
+      },
+      "speaker": {
+        "name": null,
+        "role": "commentator"
+      },
+      "original_commentary": "Well Messi six World Cup goals, Mbappé seven. There's your golden boot. This World Cup continues [cheering] to throw up shocks. Big time shocks. >> [cheering] >> So now what? Now we are seven minutes from extra time. Tagliafico De Paul Álvarez Acuña Fernández Out of Upamecano. Down again by Romero. Away by Camavinga. Chased up by Otamendi. Oof. Trying to release Mbappé there. That would have been interested interested against Romero. Álvarez, Messi surrounded. And here goes Thuram. Marcus Thuram on THE MARCH. MBAPPé, KOLO MUANI >> [cheering] >> This match has turned on its head. Argentina will be feeling totally deflated as if they've thrown it away. France will be feeling they can nick it now.",
+      "match_context": {
+        "half": null,
+        "match_minute": null,
+        "added_time": null,
+        "score": "2-2"
+      },
+      "players_mentioned": [
+        "Messi",
+        "Mbappé",
+        "Tagliafico",
+        "De Paul",
+        "Álvarez",
+        "Acuña",
+        "Fernández",
+        "Upamecano",
+        "Romero",
+        "Camavinga",
+        "Otamendi",
+        "Thuram",
+        "Marcus Thuram",
+        "Kolo Muani"
+      ],
+      "teams_mentioned": ["Argentina", "France"],
+      "event_reference": {
+        "event_id": null,
+        "event_type": null
+      },
+      "information_type": "live_commentary",
+      "data_quality": {
+        "timestamp_confidence": "high",
+        "transcript_confidence": "high"
+      }
+    }
+  ]
+}

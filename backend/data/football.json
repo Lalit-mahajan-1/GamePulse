@@ -1,0 +1,390 @@
+{
+ "sport": {
+  "slug": "football",
+  "name": "Football",
+  "description": "Association football (soccer): two teams of eleven try to score by getting the ball into the opposing goal without using their hands or arms (except the goalkeeper in their own penalty area)."
+ },
+ "sources": [
+  {
+   "key": "ifab",
+   "title": "Laws of the Game",
+   "publisher": "International Football Association Board (IFAB)",
+   "url": "https://www.theifab.com/laws-of-the-game/",
+   "version": "verify latest edition",
+   "last_verified_date": null,
+   "license_note": "IFAB copyright. Content here is an original paraphrase with reference only."
+  }
+ ],
+ "rules": [
+  {
+   "code": "field-of-play",
+   "title": "Field of play",
+   "category": "equipment-and-area",
+   "source": "ifab",
+   "summary": "A rectangular pitch with a halfway line, centre circle, penalty areas and goals at each end.",
+   "explanation": "The pitch has touchlines (long sides) and goal lines (short sides). Each end has a goal area and a larger penalty area. A centre circle surrounds the kick-off spot. Corner arcs mark the corner kick positions.",
+   "conditions": "Dimensions vary within limits set by the Laws.",
+   "exceptions": "International matches have tighter size ranges.",
+   "example": "A foul inside the penalty area by the defenders leads to a penalty kick.",
+   "reference": "Law 1"
+  },
+  {
+   "code": "players-and-subs",
+   "title": "Players and substitutions",
+   "category": "teams",
+   "source": "ifab",
+   "summary": "Each team has up to 11 players including the goalkeeper; a team must have at least 7 to play.",
+   "explanation": "Competitions set how many substitutes may be named and used. Substitutions are made when play is stopped, with the referee's permission.",
+   "conditions": "A match cannot start or continue if a team has fewer than 7 players.",
+   "exceptions": "Competition rules decide the number of substitutions.",
+   "example": "A coach replaces a tired winger during a stoppage.",
+   "reference": "Law 3"
+  },
+  {
+   "code": "match-duration",
+   "title": "Match duration",
+   "category": "time",
+   "source": "ifab",
+   "summary": "Two halves of 45 minutes with a half-time break; the referee adds time for stoppages.",
+   "explanation": "The referee adds stoppage (injury) time at the end of each half to make up lost time from substitutions, injuries or delays. Knockout games may use extra time and a penalty shoot-out when drawn.",
+   "conditions": "Half-time is typically up to 15 minutes.",
+   "exceptions": "Competition rules may change duration, for example in youth matches.",
+   "example": "The board shows 4 added minutes at the end of the first half.",
+   "reference": "Law 7"
+  },
+  {
+   "code": "scoring",
+   "title": "Scoring a goal",
+   "category": "scoring",
+   "source": "ifab",
+   "summary": "A goal is scored when the whole ball crosses the goal line between the posts and under the crossbar.",
+   "explanation": "The team with more goals at full time wins. No goal is awarded if an offence was committed by the attacking team in the build-up.",
+   "conditions": "The whole ball must cross the line.",
+   "exceptions": "A goal cannot be scored directly from a throw-in: if thrown into the opponents' goal a goal kick is given, and if into the thrower's own goal a corner kick.",
+   "example": "A header from a cross crosses the line and the referee points to the centre circle.",
+   "reference": "Law 10"
+  },
+  {
+   "code": "offside",
+   "title": "Offside",
+   "category": "offside",
+   "source": "ifab",
+   "summary": "A player is in an offside position if they are nearer to the opponents' goal line than both the ball and the second-last opponent, in the opponent's half; it is only an offence if they take part in play.",
+   "explanation": "The head, body or feet count; the hands and arms do not. The player is penalised when a teammate plays or touches the ball and the player is involved in active play, for example by interfering with play or an opponent or gaining an advantage.",
+   "conditions": "Being in an offside position is not an offence in itself.",
+   "exceptions": "No offside offence when receiving the ball directly from a goal kick, throw-in or corner kick, or when in their own half.",
+   "example": "A striker is ahead of the last defender when a through ball is played, then receives it: offside, indirect free kick to defenders.",
+   "reference": "Law 11"
+  },
+  {
+   "code": "fouls-misconduct",
+   "title": "Fouls and misconduct",
+   "category": "fouls",
+   "source": "ifab",
+   "summary": "Careless, reckless or excessive-force challenges are fouls; the referee may show a yellow card (caution) or red card (sending-off).",
+   "explanation": "A direct free kick or penalty kick is given for offences such as tripping, kicking, pushing or handling the ball deliberately. A yellow card is a caution; two yellows in a match mean a red. A straight red card is for serious foul play, violent conduct, or denying an obvious goal-scoring opportunity.",
+   "conditions": "Judged by the referee; advantage can be played.",
+   "exceptions": "Goalkeepers may handle the ball inside their own penalty area.",
+   "example": "A reckless slide tackle from behind earns a yellow card and a free kick.",
+   "reference": "Law 12"
+  },
+  {
+   "code": "free-kicks",
+   "title": "Free kicks",
+   "category": "restarts",
+   "source": "ifab",
+   "summary": "Direct free kicks can score directly; indirect free kicks must touch another player before a goal counts.",
+   "explanation": "The ball is stationary when kicked. Opponents must stay at least a set distance away (about 9.15 m) until the ball is in play.",
+   "conditions": "The kicker cannot touch the ball again until another player has.",
+   "exceptions": "Inside the penalty area, the defending team's free kicks have additional rules about leaving the area.",
+   "example": "A foul 20 metres out leads to a direct free kick over the wall.",
+   "reference": "Law 13"
+  },
+  {
+   "code": "penalty-kick",
+   "title": "Penalty kick",
+   "category": "restarts",
+   "source": "ifab",
+   "summary": "A direct free kick from the penalty mark awarded for a direct free-kick offence by the defending team inside its own penalty area.",
+   "explanation": "Only the kicker and the defending goalkeeper are in the area; the goalkeeper must keep at least part of one foot on the goal line until the ball is kicked.",
+   "conditions": "The ball is kicked forward.",
+   "exceptions": "If the kicker feints illegally, an indirect free kick is given to the opposition.",
+   "example": "A defender pushes a striker in the box: penalty.",
+   "reference": "Law 14"
+  },
+  {
+   "code": "throw-in",
+   "title": "Throw-in",
+   "category": "restarts",
+   "source": "ifab",
+   "summary": "When the ball fully crosses a touchline, the opponent of the last team to touch it restarts with a throw-in using both hands from behind and over the head.",
+   "explanation": "The thrower faces the field, has part of each foot on or behind the touchline, and must throw from where the ball left the field.",
+   "conditions": "Both hands, over the head.",
+   "exceptions": "A goal cannot be scored directly from a throw-in.",
+   "example": "The ball goes out off a defender, so the other team throws it in.",
+   "reference": "Law 15"
+  },
+  {
+   "code": "goal-kick-corner",
+   "title": "Goal kick and corner kick",
+   "category": "restarts",
+   "source": "ifab",
+   "summary": "If the whole ball crosses the goal line, the attackers last touched it, a goal kick is given; if defenders last touched it, a corner kick is given.",
+   "explanation": "A goal kick is taken from the goal area; a corner kick from the corner arc nearest to where the ball went out.",
+   "conditions": "Ball must cross the goal line, not scored.",
+   "exceptions": "No offside from either restart.",
+   "example": "The defender deflects a shot over the goal line: corner to the attackers.",
+   "reference": "Laws 16 and 17"
+  }
+ ],
+ "concepts": [
+  {
+   "term": "Dribbling",
+   "definition": "Moving with the ball under close control using your feet.",
+   "example": "The winger dribbled past two defenders.",
+   "source": "ifab"
+  },
+  {
+   "term": "Through ball",
+   "definition": "A pass into space behind the defence for a teammate to run on to.",
+   "example": "A through ball split the defence.",
+   "source": "ifab"
+  },
+  {
+   "term": "Clean sheet",
+   "definition": "A match where a team concedes no goals.",
+   "example": "The keeper kept a clean sheet.",
+   "source": "ifab"
+  },
+  {
+   "term": "Hat-trick",
+   "definition": "Three goals by the same player in one match.",
+   "example": "He scored a hat-trick in the final.",
+   "source": "ifab"
+  },
+  {
+   "term": "Set piece",
+   "definition": "A planned restart from a dead ball, like a corner or free kick.",
+   "example": "The goal came from a set piece.",
+   "source": "ifab"
+  },
+  {
+   "term": "Advantage",
+   "definition": "The referee lets play continue after a foul if the fouled team benefits.",
+   "example": "The referee played advantage and the attack continued.",
+   "source": "ifab"
+  },
+  {
+   "term": "Stoppage time",
+   "definition": "Extra minutes added by the referee at the end of each half.",
+   "example": "A last-minute winner in stoppage time.",
+   "source": "ifab"
+  },
+  {
+   "term": "Press",
+   "definition": "Winning the ball back by closing down opponents high up the pitch.",
+   "example": "The team pressed high and forced an error.",
+   "source": "ifab"
+  },
+  {
+   "term": "Formation",
+   "definition": "How outfield players are arranged, such as 4-3-3 (defenders-midfielders-forwards).",
+   "example": "The coach switched to a 4-4-2.",
+   "source": "ifab"
+  },
+  {
+   "term": "VAR",
+   "definition": "Video Assistant Referee, a team who review major decisions such as goals, penalties and red cards.",
+   "example": "VAR checked the goal for offside.",
+   "source": "ifab"
+  }
+ ],
+ "positions": [
+  {
+   "name": "Goalkeeper",
+   "field_location": "In and around their own goal and penalty area.",
+   "responsibilities": "Stop shots, command the area, start attacks with throws and kicks; may use hands in the penalty area.",
+   "strategic_purpose": "Last line of defence and first attacker in build-up."
+  },
+  {
+   "name": "Centre-back",
+   "field_location": "Central defence in front of the goalkeeper.",
+   "responsibilities": "Win headers, block shots, mark strikers, and pass out from the back.",
+   "strategic_purpose": "Anchor the defensive shape."
+  },
+  {
+   "name": "Full-back",
+   "field_location": "Wide defence on the left or right.",
+   "responsibilities": "Defend the flanks and support attacks by overlapping.",
+   "strategic_purpose": "Provide width and cover wingers."
+  },
+  {
+   "name": "Defensive midfielder",
+   "field_location": "Midfield, just in front of the defence.",
+   "responsibilities": "Break up attacks and protect the back line.",
+   "strategic_purpose": "Shield the defence and recycle possession."
+  },
+  {
+   "name": "Central midfielder",
+   "field_location": "Centre of the pitch.",
+   "responsibilities": "Link defence and attack with passing, tackling and movement.",
+   "strategic_purpose": "Control the tempo of the game."
+  },
+  {
+   "name": "Attacking midfielder",
+   "field_location": "Just behind the striker.",
+   "responsibilities": "Create chances with passes and take shots.",
+   "strategic_purpose": "Connect midfield to attack."
+  },
+  {
+   "name": "Winger",
+   "field_location": "Wide areas on the left or right.",
+   "responsibilities": "Dribble, cross and cut inside to shoot.",
+   "strategic_purpose": "Stretch the defence and supply crosses."
+  },
+  {
+   "name": "Striker",
+   "field_location": "Furthest forward, near the opponent's goal.",
+   "responsibilities": "Score goals, hold up play and press defenders.",
+   "strategic_purpose": "Finish the chances the team creates."
+  }
+ ],
+ "modules": [
+  {
+   "title": "What is football?",
+   "level": "beginner",
+   "description": "The core idea.",
+   "topics": [
+    {
+     "title": "Introduction to football",
+     "content": "Two teams of eleven try to score in the opposing goal using any part of the body except the hands and arms. The goalkeeper may use hands inside their own penalty area. The team with more goals after 90 minutes wins."
+    }
+   ]
+  },
+  {
+   "title": "Equipment and pitch",
+   "level": "beginner",
+   "description": "What you need.",
+   "topics": [
+    {
+     "title": "Pitch markings and equipment",
+     "content": "A round ball, goals with a crossbar and posts, shin pads and boots. The pitch has touchlines, goal lines, a halfway line, centre circle, penalty areas, goal areas and corner arcs."
+    }
+   ]
+  },
+  {
+   "title": "Rules and scoring",
+   "level": "beginner",
+   "description": "Basic laws.",
+   "topics": [
+    {
+     "title": "Goals, fouls and restarts",
+     "content": "A goal is scored when the whole ball crosses the goal line. Fouls lead to free kicks or penalties and cards. When the ball goes out, play restarts with a throw-in, corner kick or goal kick."
+    }
+   ]
+  },
+  {
+   "title": "Player positions",
+   "level": "beginner",
+   "description": "Who plays where.",
+   "topics": [
+    {
+     "title": "Understanding positions",
+     "content": "Goalkeeper, defenders (centre-backs and full-backs), midfielders and forwards. Formations such as 4-3-3 describe how many players are in each line."
+    }
+   ]
+  },
+  {
+   "title": "Gameplay",
+   "level": "intermediate",
+   "description": "How a match flows.",
+   "topics": [
+    {
+     "title": "From kick-off to final whistle",
+     "content": "The match starts with a kick-off from the centre spot. Teams build up with passing, defend by marking and pressing, and use set pieces. Substitutions and injury time change the final minutes."
+    }
+   ]
+  },
+  {
+   "title": "Common strategies",
+   "level": "intermediate",
+   "description": "Team tactics.",
+   "topics": [
+    {
+     "title": "Attack and defence ideas",
+     "content": "High press versus low block, counter-attacks, playing out from the back, overlapping full-backs and using width. Offside traps are used by defences."
+    }
+   ]
+  },
+  {
+   "title": "Advanced concepts",
+   "level": "advanced",
+   "description": "Deeper ideas.",
+   "topics": [
+    {
+     "title": "VAR, offside nuance and shape",
+     "content": "VAR reviews goals, penalties, direct red cards and mistaken identity. Offside depends on involvement in active play. Advanced shape includes half-spaces, pressing triggers and rest defence."
+    }
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "title": "Offside explained",
+   "rule": "offside",
+   "description": "Step-by-step offside using a through ball.",
+   "scenes": [
+    "Top view: attacker, last defender, ball and halfway line.",
+    "Teammate passes; a line is drawn through the second-last defender.",
+    "Attacker ahead of the line at the moment of the pass: marked offside position.",
+    "Contrast with an onside run from behind the line."
+   ],
+   "labels": [
+    "Second-last defender",
+    "Attacker",
+    "Passer",
+    "Offside line"
+   ],
+   "duration_seconds": 45,
+   "asset_url": "placeholder://animations/football/offside"
+  },
+  {
+   "title": "Formation 4-3-3",
+   "topic": "Understanding positions",
+   "description": "Players slide into a 4-3-3 shape with labels.",
+   "scenes": [
+    "Empty pitch.",
+    "Players appear line by line from goalkeeper to forwards.",
+    "Highlight attacking and defensive movements."
+   ],
+   "labels": [
+    "GK",
+    "CB",
+    "FB",
+    "CM",
+    "DM",
+    "Winger",
+    "Striker"
+   ],
+   "duration_seconds": 40,
+   "asset_url": "placeholder://animations/football/433"
+  },
+  {
+   "title": "Penalty kick procedure",
+   "rule": "penalty-kick",
+   "description": "Who stands where for a penalty.",
+   "scenes": [
+    "Penalty area with the penalty mark highlighted.",
+    "Kicker steps up; others wait outside the area.",
+    "Goalkeeper on the line; kick taken."
+   ],
+   "labels": [
+    "Penalty mark",
+    "Penalty area",
+    "Goal line"
+   ],
+   "duration_seconds": 25,
+   "asset_url": "placeholder://animations/football/penalty"
+  }
+ ]
+}

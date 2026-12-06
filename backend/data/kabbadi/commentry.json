@@ -1,0 +1,318 @@
+{
+  "match_metadata": {
+    "match_id": "SLK_001",
+    "sport": "kabaddi",
+    "tournament": "Sri Lanka Kabaddi Finals",
+    "team_a": "Sri Lanka",
+    "team_b": "Opponent",
+    "video_id": "VID_SLK_001",
+    "video_duration_seconds": 720,
+    "language": "en",
+    "transcript_source": "NoteGPT"
+  },
+
+  "match_context": {
+    "period": "full_match",
+    "current_score": {
+      "team_a": null,
+      "team_b": null
+    },
+    "time_remaining": null,
+    "current_raiding_team": null,
+    "match_phase": null
+  },
+
+  "transcript_segments": [
+    {
+      "segment_id": "SEG_001",
+      "timestamp": {
+        "start": 1,
+        "end": 15
+      },
+      "speaker": {
+        "name": "Commentator 1",
+        "role": "sports_commentator"
+      },
+      "original_transcript": "Sri Lanka starting super High five. Starting defense point number.",
+      "event": {
+        "event_id": "EVT_001",
+        "event_type": "match_start",
+        "event_subtype": "team_announcement",
+        "players_involved": [],
+        "actions": ["match_started", "team_sri_lanka_announced"],
+        "outcome": {
+          "result": "match_started"
+        }
+      },
+      "match_state": {
+        "score_before": {
+          "team_a": 0,
+          "team_b": 0
+        },
+        "score_after": {
+          "team_a": 0,
+          "team_b": 0
+        },
+        "time_remaining": "12:00",
+        "players_on_mat": {
+          "team_a": 7,
+          "team_b": 7
+        }
+      },
+      "kabaddi_concepts": ["team_start", "defense_formation"],
+      "tactical_observations": [
+        {
+          "observation": "Sri Lanka starts with a strong defensive formation.",
+          "evidence_source": "commentary",
+          "confidence": "high"
+        }
+      ],
+      "importance": {
+        "level": "high",
+        "reason": "Match commencement and initial formation are crucial"
+      },
+      "data_quality": {
+        "transcript_verified": true,
+        "player_identified": false,
+        "score_verified": false,
+        "missing_fields": []
+      }
+    },
+
+    {
+      "segment_id": "SEG_002",
+      "timestamp": {
+        "start": 16,
+        "end": 60
+      },
+      "speaker": {
+        "name": "Commentator 1",
+        "role": "sports_commentator"
+      },
+      "original_transcript": "Kumarjit Raider. Moan hold advance and holding rotation right defense. Defense bench multi-point raid pankage moi kamal.",
+      "event": {
+        "event_id": "EVT_002",
+        "event_type": "raid",
+        "event_subtype": "multi_point_raid",
+        "players_involved": [
+          {
+            "player_name": "Kumarjit",
+            "team": "Sri Lanka",
+            "role": "raider",
+            "action": "multi_point_touch"
+          }
+        ],
+        "actions": [
+          "raider_advance",
+          "holding_rotation",
+          "multiple_defenders_touched"
+        ],
+        "outcome": {
+          "result": "multi_point_raid_successful",
+          "points_scored": 3
+        }
+      },
+      "match_state": {
+        "score_before": {
+          "team_a": 0,
+          "team_b": 0
+        },
+        "score_after": {
+          "team_a": 3,
+          "team_b": 0
+        },
+        "time_remaining": "11:30",
+        "players_on_mat": {
+          "team_a": 7,
+          "team_b": 7
+        }
+      },
+      "kabaddi_concepts": ["raiding", "multi_point_raid", "tackling_rotation"],
+      "tactical_observations": [
+        {
+          "observation": "Raider Kumarjit used rotation to confuse defenders, leading to a multi-point raid.",
+          "evidence_source": "commentary",
+          "confidence": "medium"
+        }
+      ],
+      "importance": {
+        "level": "high",
+        "reason": "Early multiple points scored crucial for momentum"
+      },
+      "data_quality": {
+        "transcript_verified": true,
+        "player_identified": true,
+        "score_verified": false,
+        "missing_fields": []
+      }
+    },
+
+    {
+      "segment_id": "SEG_003",
+      "timestamp": {
+        "start": 61,
+        "end": 100
+      },
+      "speaker": {
+        "name": "Commentator 1",
+        "role": "sports_commentator"
+      },
+      "original_transcript": "Advanced tackle. Deep shanker. Tackle all out riang. What is love expressing? Escape route. Unpossible bro. Defense form Sri Lanka.",
+      "event": {
+        "event_id": "EVT_003",
+        "event_type": "tackle",
+        "event_subtype": "advanced_tackle",
+        "players_involved": [
+          {
+            "player_name": null,
+            "team": "Sri Lanka",
+            "role": "defense",
+            "action": "advanced_tackle"
+          }
+        ],
+        "actions": ["advanced_tackle_attempt", "escaped_failed"],
+        "outcome": {
+          "result": "successful_tackle",
+          "points_scored": 1
+        }
+      },
+      "match_state": {
+        "score_before": {
+          "team_a": 3,
+          "team_b": 0
+        },
+        "score_after": {
+          "team_a": 4,
+          "team_b": 0
+        },
+        "time_remaining": "10:45",
+        "players_on_mat": {
+          "team_a": 7,
+          "team_b": 7
+        }
+      },
+      "kabaddi_concepts": ["tackle", "defense_formation", "escape_route"],
+      "tactical_observations": [
+        {
+          "observation": "Sri Lanka's defense formed a strong advanced tackle to prevent escape.",
+          "evidence_source": "commentary",
+          "confidence": "high"
+        }
+      ],
+      "importance": {
+        "level": "medium",
+        "reason": "Stop raid and score defensive points"
+      },
+      "data_quality": {
+        "transcript_verified": true,
+        "player_identified": false,
+        "score_verified": false,
+        "missing_fields": ["player_name"]
+      }
+    },
+
+    {
+      "segment_id": "SEG_004",
+      "timestamp": {
+        "start": 380,
+        "end": 390
+      },
+      "speaker": {
+        "name": "Commentator 1",
+        "role": "sports_commentator"
+      },
+      "original_transcript": "Super tackle on us. Next place.",
+      "event": {
+        "event_id": "EVT_004",
+        "event_type": "tackle",
+        "event_subtype": "super_tackle",
+        "players_involved": [],
+        "actions": ["super_tackle_executed"],
+        "outcome": {
+          "result": "super_tackle_successful",
+          "points_scored": 2
+        }
+      },
+      "match_state": {
+        "score_before": {
+          "team_a": null,
+          "team_b": null
+        },
+        "score_after": {
+          "team_a": null,
+          "team_b": null
+        },
+        "time_remaining": null,
+        "players_on_mat": {
+          "team_a": 7,
+          "team_b": 7
+        }
+      },
+      "kabaddi_concepts": ["super_tackle"],
+      "tactical_observations": [
+        {
+          "observation": "Sri Lanka executed a super tackle, gaining multiple points.",
+          "evidence_source": "commentary",
+          "confidence": "medium"
+        }
+      ],
+      "importance": {
+        "level": "high",
+        "reason": "Super tackles shift momentum in defense favor"
+      },
+      "data_quality": {
+        "transcript_verified": true,
+        "player_identified": false,
+        "score_verified": false,
+        "missing_fields": []
+      }
+    },
+
+    {
+      "segment_id": "SEG_005",
+      "timestamp": {
+        "start": 690,
+        "end": 720
+      },
+      "speaker": {
+        "name": "Commentator 1",
+        "role": "sports_commentator"
+      },
+      "original_transcript": "Championship gold medal kati championship winner Gold medal gold medal and I had requestari to now hand over the Commonwealth Kabaddi Championship Trophy to Suji Singh and the Indian team Singhaptain Singh offense. Commonwealth Championship season 8 champion.",
+      "event": {
+        "event_id": "EVT_005",
+        "event_type": "award_ceremony",
+        "event_subtype": "trophy_presentation",
+        "players_involved": [
+          {
+            "player_name": "Suji Singh",
+            "team": "India",
+            "role": "captain"
+          }
+        ],
+        "actions": ["trophy_handover", "championship_won"],
+        "outcome": {
+          "result": "championship_awarded"
+        }
+      },
+      "match_state": {
+        "score_before": null,
+        "score_after": null,
+        "time_remaining": null,
+        "players_on_mat": null
+      },
+      "kabaddi_concepts": ["award_ceremony", "championship_winner"],
+      "tactical_observations": [],
+      "importance": {
+        "level": "high",
+        "reason": "End of tournament and awarding ceremony"
+      },
+      "data_quality": {
+        "transcript_verified": true,
+        "player_identified": true,
+        "score_verified": false,
+        "missing_fields": []
+      }
+    }
+  ]
+}
